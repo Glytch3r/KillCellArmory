@@ -1,0 +1,29 @@
+module Base{
+    item PEQ15_BEAM
+    {
+        Type = WeaponPart,
+        DisplayName = PEQ15_BEAM,
+        Icon = LXMG,
+        Weight = 0.01,
+        ReloadTimeModifier = 0,
+        WeightModifier = 0.2,
+        AimingTimeModifier = -2,
+        RecoilDelayModifier = 0,
+        HitChanceModifier = 5,
+        MinRangeModifier = 0,
+        MaxRangeModifier = 0.1,
+        DamageModifier = 0,
+        AngleModifier = 0,
+        ClipSizeModifier = 0,
+        MountOn = M4A1;M4A1_black;M4A1_tan,
+        PartType = Hide_Beam,
+        WorldStaticModel = PEQ15_BEAM,
+        ToolTip = NONE,
+    }
+    model PEQ15_BEAM
+	{
+		mesh = Laser/Lasers|PEQ15_BEAM,
+	    texture = GunTexture/Peq15_Beam_tex,
+        shader = basicEffect_Beam_Red,
+    }
+}

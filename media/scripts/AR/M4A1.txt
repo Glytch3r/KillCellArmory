@@ -1,0 +1,585 @@
+module Base
+{
+    item M4A1
+    {
+
+        DisplayCategory = Weapon,
+        ImpactSound	=	null,
+        MaxRange	=	40,
+        WeaponSprite	=	M4A1,
+        SoundVolume	=	40,
+        MinAngle	=	0.965,
+        Type	=	Weapon,
+        MinimumSwingTime	=	0.5,
+        ToHitModifier	=	1.5,
+        NPCSoundBoost	=	1.5,
+        KnockBackOnNoDeath	=	TRUE,
+        Ranged	=	TRUE,
+        SwingAmountBeforeImpact	=	0,
+        ProjectileCount	=	1,
+        ConditionLowerChanceOneIn	=	130,
+        CyclicRateMultiplier = 0.8,
+        AimReleaseSound = M16AimRelease,
+        Weight	=	3.6,
+        SplatNumber	=	3,
+        PushBackMod	=	0.3,
+        SubCategory	=	Firearm,
+        ConditionMax	=	25,
+        ShareDamage	=	FALSE,
+        MaxHitCount	=	3,
+        PiercingBullets = TRUE,
+        IsAimedFirearm	=	TRUE,
+        DoorDamage	=	20,
+        UseEndurance	=	FALSE,
+        SwingAnim	=	Rifle,
+        DisplayName	=	M4A1 Assault Rifle,
+        MinRange	=	0.0,
+        SwingTime	=	0.7,
+        MultipleHitConditionAffected	=	FALSE,
+		BringToBearSound = M16BringToBear,
+        SwingSound	=	M4Shoot,
+        HitSound = BulletHitBody,
+		ClickSound = M16Jam,
+        SoundRadius	=	100,
+        MinDamage	=	8,
+        MaxDamage	=	15,
+        SplatSize	=	3,
+        KnockdownMod	=	4,
+        SplatBloodOnNoDeath	=	TRUE,
+        Icon	=	M4A1,
+        RunAnim	=	Run_Weapon2,
+        IdleAnim	=	Idle_Weapon2,
+        CriticalChance = 60,
+        CritDmgMultiplier = 3,
+        AimingPerkCritModifier = 2,
+        HitChance = 100,
+        AimingPerkHitChanceModifier = 1,
+        AimingPerkMinAngleModifier = 0,
+        AimingPerkRangeModifier = 0,
+        RecoilDelay = 3,
+        SoundGain = 2,
+        ReloadTime = 18,
+        AimingTime = 15,
+        RequiresEquippedBothHands = TRUE,
+        BreakSound = M16Break,
+        TwoHandWeapon = TRUE,
+        MetalValue = 45,
+        AmmoBox = 556Box,
+        MaxAmmo = 30,
+		EquipSound = M16Equip,
+		UnequipSound = M16UnEquip,
+        InsertAmmoSound = AKplayReloadSound,
+        EjectAmmoSound = M16EjectAmmo,
+		InsertAmmoStartSound = ,
+		InsertAmmoStopSound = M16InsertAmmoStop,
+		EjectAmmoStartSound = M16EjectAmmoStart,
+		EjectAmmoStopSound = M16EjectAmmoStop,
+        ShellFallSound = M16CartridgeFall,
+        RackSound = M16Rack,
+        MagazineType = Base.556Clip,
+        AmmoType = Base.556Bullets,
+        WeaponReloadType = boltaction,
+        JamGunChance = 0,
+        AttachmentType = Rifle,
+        FireMode = Auto,
+        FireModePossibilities = Auto/Single,
+        StopPower = 2,
+        WorldRender = TRUE,
+        Tags = HasMetal;Firearm,
+        MuzzleFlashModelKey = muzzle_flash_assault_rifle,
+
+        ModelWeaponPart = Gunpart.M4A1_aimpoint_magnifer_tan Gunpart.M4A1_aimpoint_magnifer_tan Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_aimpoint_tan Gunpart.M4A1_aimpoint_tan Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_M4A1_eotech_magnifer Gunpart.M4A1_eotech_magnifer Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_eotech_vudu Gunpart.M4A1_eotech_vudu Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_specter Gunpart.M4A1_specter Scope Scope,
+        ModelWeaponPart = Gunpart.Aimpoint_laser Gunpart.Aimpoint_laser Scope Scope,
+        ModelWeaponPart = Gunpart.Eotech_black Gunpart.Eotech_black Scope Scope,
+        ModelWeaponPart = Gunpart.Eotech_tan Gunpart.Eotech_tan Scope Scope,
+        ModelWeaponPart = Gunpart.Leopold_combo Gunpart.Leopold_combo Scope Scope,
+        ModelWeaponPart = Gunpart.NightForce Gunpart.NightForce Scope Scope,
+        ModelWeaponPart = Gunpart.NightForce_reddot Gunpart.NightForce_reddot Scope Scope,
+        ModelWeaponPart = Gunpart.Vortex_black Gunpart.Vortex_black Scope Scope,
+
+        ModelWeaponPart = Gunpart.M4A1_suppressor_tan Gunpart.M4A1_suppressor_tan Canon Canon,
+        ModelWeaponPart = Gunpart.M4A1_suppressor_black Gunpart.M4A1_suppressor_black Canon Canon,
+        ModelWeaponPart = Gunpart.Sig_suppressor Gunpart.Sig_suppressor Canon Canon,
+
+        ModelWeaponPart = Gunpart.PEQ15 Gunpart.PEQ15 Laser Laser,
+
+        ModelWeaponPart = Gunpart.AngleGrip Gunpart.AngleGrip Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_1 Gunpart.Grip_1 Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_2 Gunpart.Grip_2 Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_3 Gunpart.Grip_3 Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_4 Gunpart.Grip_4 Grip Grip,
+
+        ModelWeaponPart = Gunpart.Clip_mag_556_30rnd Gunpart.Clip_mag_556_30rnd Clip Clip,
+        ModelWeaponPart = Gunpart.Clip_drum_556_60rnd Gunpart.Clip_drum_556_60rnd Clip Clip,
+        ModelWeaponPart = Gunpart.Clip_drum_556_100rnd Gunpart.Clip_drum_556_100rnd Clip Clip,
+    }
+	    model M4A1
+	{
+		mesh = AR/M4A1|M4A1,
+		texture = GunTexture/M4A1_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.3550 0.0300,
+			rotate = 90.0000 180.0000 0.0000,
+		}
+
+		attachment Handguard
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Mount
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Grip
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Stool
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+    item M4A1_tan
+    {
+        DisplayCategory = Weapon,
+        ImpactSound	=	null,
+        MaxRange	=	40,
+        WeaponSprite	=	M4A1_tan,
+        SoundVolume	=	40,
+        MinAngle	=	0.965,
+        Type	=	Weapon,
+        MinimumSwingTime	=	0.5,
+        ToHitModifier	=	1.5,
+        NPCSoundBoost	=	1.5,
+        KnockBackOnNoDeath	=	TRUE,
+        Ranged	=	TRUE,
+        SwingAmountBeforeImpact	=	0,
+        ProjectileCount	=	1,
+        ConditionLowerChanceOneIn	=	130,
+        CyclicRateMultiplier = 0.8,
+        AimReleaseSound = M16AimRelease,
+        Weight	=	3.6,
+        SplatNumber	=	3,
+        PushBackMod	=	0.3,
+        SubCategory	=	Firearm,
+        ConditionMax	=	25,
+        ShareDamage	=	FALSE,
+        MaxHitCount	=	3,
+        PiercingBullets = TRUE,
+        IsAimedFirearm	=	TRUE,
+        DoorDamage	=	20,
+        UseEndurance	=	FALSE,
+        SwingAnim	=	Rifle,
+        DisplayName	=	M4A1_tan Assault Rifle,
+        MinRange	=	0.0,
+        SwingTime	=	0.7,
+        MultipleHitConditionAffected	=	FALSE,
+		BringToBearSound = M16BringToBear,
+        SwingSound	=	M4Shoot,
+        HitSound = BulletHitBody,
+		ClickSound = M16Jam,
+        SoundRadius	=	100,
+        MinDamage	=	8,
+        MaxDamage	=	15,
+        SplatSize	=	3,
+        KnockdownMod	=	4,
+        SplatBloodOnNoDeath	=	TRUE,
+        Icon	=	M4A1_tan,
+        RunAnim	=	Run_Weapon2,
+        IdleAnim	=	Idle_Weapon2,
+        CriticalChance = 60,
+        CritDmgMultiplier = 3,
+        AimingPerkCritModifier = 2,
+        HitChance = 100,
+        AimingPerkHitChanceModifier = 1,
+        AimingPerkMinAngleModifier = 0,
+        AimingPerkRangeModifier = 0,
+        RecoilDelay = 3,
+        SoundGain = 2,
+        ReloadTime = 18,
+        AimingTime = 15,
+        RequiresEquippedBothHands = TRUE,
+        BreakSound = M16Break,
+        TwoHandWeapon = TRUE,
+        MetalValue = 45,
+        AmmoBox = 556Box,
+        MaxAmmo = 30,
+		EquipSound = M16Equip,
+		UnequipSound = M16UnEquip,
+        InsertAmmoSound = AKplayReloadSound,
+        EjectAmmoSound = M16EjectAmmo,
+		InsertAmmoStartSound = ,
+		InsertAmmoStopSound = M16InsertAmmoStop,
+		EjectAmmoStartSound = M16EjectAmmoStart,
+		EjectAmmoStopSound = M16EjectAmmoStop,
+        ShellFallSound = M16CartridgeFall,
+        RackSound = M16Rack,
+        MagazineType = Base.556Clip,
+        AmmoType = Base.556Bullets,
+        WeaponReloadType = boltaction,
+        JamGunChance = 0,
+        AttachmentType = Rifle,
+        FireMode = Auto,
+        FireModePossibilities = Auto/Single,
+        StopPower = 2,
+        WorldRender = TRUE,
+        Tags = HasMetal;Firearm,
+        MuzzleFlashModelKey = muzzle_flash_assault_rifle,
+
+        ModelWeaponPart = Gunpart.M4A1_aimpoint_magnifer_tan Gunpart.M4A1_aimpoint_magnifer_tan Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_aimpoint_tan Gunpart.M4A1_aimpoint_tan Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_M4A1_eotech_magnifer Gunpart.M4A1_eotech_magnifer Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_eotech_vudu Gunpart.M4A1_eotech_vudu Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_specter Gunpart.M4A1_specter Scope Scope,
+        ModelWeaponPart = Gunpart.Aimpoint_laser Gunpart.Aimpoint_laser Scope Scope,
+        ModelWeaponPart = Gunpart.Eotech_black Gunpart.Eotech_black Scope Scope,
+        ModelWeaponPart = Gunpart.Eotech_tan Gunpart.Eotech_tan Scope Scope,
+        ModelWeaponPart = Gunpart.Leopold_combo Gunpart.Leopold_combo Scope Scope,
+        ModelWeaponPart = Gunpart.NightForce Gunpart.NightForce Scope Scope,
+        ModelWeaponPart = Gunpart.NightForce_reddot Gunpart.NightForce_reddot Scope Scope,
+        ModelWeaponPart = Gunpart.Vortex_black Gunpart.Vortex_black Scope Scope,
+
+        ModelWeaponPart = Gunpart.M4A1_suppressor_tan Gunpart.M4A1_suppressor_tan Canon Canon,
+        ModelWeaponPart = Gunpart.M4A1_suppressor_black Gunpart.M4A1_suppressor_black Canon Canon,
+        ModelWeaponPart = Gunpart.Sig_suppressor Gunpart.Sig_suppressor Canon Canon,
+
+        ModelWeaponPart = Gunpart.PEQ15 Gunpart.PEQ15 Laser Laser,
+
+        ModelWeaponPart = Gunpart.AngleGrip Gunpart.AngleGrip Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_1 Gunpart.Grip_1 Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_2 Gunpart.Grip_2 Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_3 Gunpart.Grip_3 Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_4 Gunpart.Grip_4 Grip Grip,
+
+        ModelWeaponPart = Gunpart.Clip_mag_556_30rnd Gunpart.Clip_mag_556_30rnd Clip Clip,
+        ModelWeaponPart = Gunpart.Clip_drum_556_60rnd Gunpart.Clip_drum_556_60rnd Clip Clip,
+        ModelWeaponPart = Gunpart.Clip_drum_556_100rnd Gunpart.Clip_drum_556_100rnd Clip Clip,
+        
+    }
+	    model M4A1_tan
+	{
+		mesh = AR/M4A1|M4A1_tan,
+		texture = GunTexture/M4A1_tan_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.3550 0.0300,
+			rotate = 90.0000 180.0000 0.0000,
+		}
+
+		attachment Handguard
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Mount
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Grip
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Stool
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+    item M4A1_black
+    {
+        DisplayCategory = Weapon,
+        ImpactSound	=	null,
+        MaxRange	=	40,
+        WeaponSprite	=	M4A1_black,
+        SoundVolume	=	40,
+        MinAngle	=	0.965,
+        Type	=	Weapon,
+        MinimumSwingTime	=	0.5,
+        ToHitModifier	=	1.5,
+        NPCSoundBoost	=	1.5,
+        KnockBackOnNoDeath	=	TRUE,
+        Ranged	=	TRUE,
+        SwingAmountBeforeImpact	=	0,
+        ProjectileCount	=	1,
+        ConditionLowerChanceOneIn	=	130,
+        CyclicRateMultiplier = 0.8,
+        AimReleaseSound = M16AimRelease,
+        Weight	=	3.6,
+        SplatNumber	=	3,
+        PushBackMod	=	0.3,
+        SubCategory	=	Firearm,
+        ConditionMax	=	25,
+        ShareDamage	=	FALSE,
+        MaxHitCount	=	3,
+        PiercingBullets = TRUE,
+        IsAimedFirearm	=	TRUE,
+        DoorDamage	=	20,
+        UseEndurance	=	FALSE,
+        SwingAnim	=	Rifle,
+        DisplayName	=	M4A1_black Assault Rifle,
+        MinRange	=	0.0,
+        SwingTime	=	0.7,
+        MultipleHitConditionAffected	=	FALSE,
+		BringToBearSound = M16BringToBear,
+        SwingSound	=	M4Shoot,
+        HitSound = BulletHitBody,
+		ClickSound = M16Jam,
+        SoundRadius	=	100,
+        MinDamage	=	8,
+        MaxDamage	=	15,
+        SplatSize	=	3,
+        KnockdownMod	=	4,
+        SplatBloodOnNoDeath	=	TRUE,
+        Icon	=	M4A1_black,
+        RunAnim	=	Run_Weapon2,
+        IdleAnim	=	Idle_Weapon2,
+        CriticalChance = 60,
+        CritDmgMultiplier = 3,
+        AimingPerkCritModifier = 2,
+        HitChance = 100,
+        AimingPerkHitChanceModifier = 1,
+        AimingPerkMinAngleModifier = 0,
+        AimingPerkRangeModifier = 0,
+        RecoilDelay = 3,
+        SoundGain = 2,
+        ReloadTime = 18,
+        AimingTime = 15,
+        RequiresEquippedBothHands = TRUE,
+        BreakSound = M16Break,
+        TwoHandWeapon = TRUE,
+        MetalValue = 45,
+        AmmoBox = 556Box,
+        MaxAmmo = 30,
+		EquipSound = M16Equip,
+		UnequipSound = M16UnEquip,
+        InsertAmmoSound = AKplayReloadSound,
+        EjectAmmoSound = M16EjectAmmo,
+		InsertAmmoStartSound = ,
+		InsertAmmoStopSound = M16InsertAmmoStop,
+		EjectAmmoStartSound = M16EjectAmmoStart,
+		EjectAmmoStopSound = M16EjectAmmoStop,
+        ShellFallSound = M16CartridgeFall,
+        RackSound = M16Rack,
+        MagazineType = Base.556Clip,
+        AmmoType = Base.556Bullets,
+        WeaponReloadType = boltaction,
+        JamGunChance = 0,
+        AttachmentType = Rifle,
+        FireMode = Auto,
+        FireModePossibilities = Auto/Single,
+        StopPower = 2,
+        WorldRender = TRUE,
+        Tags = HasMetal;Firearm,
+        MuzzleFlashModelKey = muzzle_flash_assault_rifle,
+
+        ModelWeaponPart = Gunpart.M4A1_aimpoint_magnifer_tan Gunpart.M4A1_aimpoint_magnifer_tan Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_aimpoint_tan Gunpart.M4A1_aimpoint_tan Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_M4A1_eotech_magnifer Gunpart.M4A1_eotech_magnifer Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_eotech_vudu Gunpart.M4A1_eotech_vudu Scope Scope,
+        ModelWeaponPart = Gunpart.M4A1_specter Gunpart.M4A1_specter Scope Scope,
+        ModelWeaponPart = Gunpart.Aimpoint_laser Gunpart.Aimpoint_laser Scope Scope,
+        ModelWeaponPart = Gunpart.Eotech_black Gunpart.Eotech_black Scope Scope,
+        ModelWeaponPart = Gunpart.Eotech_tan Gunpart.Eotech_tan Scope Scope,
+        ModelWeaponPart = Gunpart.Leopold_combo Gunpart.Leopold_combo Scope Scope,
+        ModelWeaponPart = Gunpart.NightForce Gunpart.NightForce Scope Scope,
+        ModelWeaponPart = Gunpart.NightForce_reddot Gunpart.NightForce_reddot Scope Scope,
+        ModelWeaponPart = Gunpart.Vortex_black Gunpart.Vortex_black Scope Scope,
+
+        ModelWeaponPart = Gunpart.M4A1_suppressor_tan Gunpart.M4A1_suppressor_tan Canon Canon,
+        ModelWeaponPart = Gunpart.M4A1_suppressor_black Gunpart.M4A1_suppressor_black Canon Canon,
+        ModelWeaponPart = Gunpart.Sig_suppressor Gunpart.Sig_suppressor Canon Canon,
+
+        ModelWeaponPart = Gunpart.PEQ15 Gunpart.PEQ15 Laser Laser,
+
+        ModelWeaponPart = Gunpart.AngleGrip Gunpart.AngleGrip Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_1 Gunpart.Grip_1 Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_2 Gunpart.Grip_2 Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_3 Gunpart.Grip_3 Grip Grip,
+        ModelWeaponPart = Gunpart.Grip_4 Gunpart.Grip_4 Grip Grip,
+
+        ModelWeaponPart = Gunpart.Clip_mag_556_30rnd Gunpart.Clip_mag_556_30rnd Clip Clip,
+        ModelWeaponPart = Gunpart.Clip_drum_556_60rnd Gunpart.Clip_drum_556_60rnd Clip Clip,
+        ModelWeaponPart = Gunpart.Clip_drum_556_100rnd Gunpart.Clip_drum_556_100rnd Clip Clip,
+        
+    }
+	    model M4A1_black
+	{
+		mesh = AR/M4A1|M4A1_black,
+		texture = GunTexture/M4A1_black_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.3550 0.0300,
+			rotate = 90.0000 180.0000 0.0000,
+		}
+
+		attachment Handguard
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Mount
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Grip
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Stool
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+}

@@ -1,0 +1,1209 @@
+module Base
+{
+	item Pistol_1
+	{
+		DisplayCategory = Weapon,
+        Type = Weapon,
+        Weight = 1.5,
+        Icon = Pistol_1,
+        AimingPerkCritModifier = 6,
+        AimingPerkHitChanceModifier = 4,
+        AimingPerkMinAngleModifier = 0.05,
+        AimingPerkRangeModifier = 0,
+        AimReleaseSound = M1911AimRelease,
+        Aimingtime = 25,
+        AmmoBox = Base.Bullets45Box,
+        AmmoType = Base.Bullets45,
+        AttachmentType = Holster,
+        BreakSound = M1911Break,
+        BringToBearSound = M1911BringToBear,
+        ClickSound = M1911Jam,
+        ClipSize = 15,
+        ConditionLowerChanceOneIn = 200,
+        ConditionMax = 10,
+        CritDmgMultiplier = 4.0,
+        CriticalChance = 20.0,
+        DoorDamage = 5,
+        DropSound = M1911Drop,
+        EjectAmmoSound = M1911EjectAmmo,
+        EjectAmmoStartSound = M1911EjectAmmoStart,
+        EjectAmmoStopSound = M1911EjectAmmoStop,
+        EquipSound = M1911Equip,
+        HitChance = 50,
+        HitSound = BulletImpact,
+        ImpactSound = null,
+        InsertAmmoSound = M1911InsertAmmo,
+        InsertAmmoStartSound = M1911InsertAmmoStart,
+        InsertAmmoStopSound = M1911InsertAmmoStop,
+        IsAimedFirearm = true,
+        JamGunChance = 1,
+        KnockBackOnNoDeath = true,
+        KnockdownMod = 2.0,
+        MagazineType = Base.45Clip,
+        MaxAmmo = 7,
+        MaxDamage = 1.2,
+        MaxHitcount = 1,
+        MaxRange = 12.0,
+        MinSightRange = 2,
+        MaxSightRange = 6.0,
+        MetalValue = 30.0,
+        MinAngle = 0.95,
+        MinDamage = 0.9,
+        MinRange = 0.61,
+        MinimumSwingtime = 0.5,
+        MultipleHitConditionAffected = false,
+        MuzzleFlashModelKey = muzzle_flash_handgun02,
+        NPCSoundBoost = 1.5,
+        Projectilecount = 1,
+        PushBackMod = 0.3,
+        RackSound = M1911Rack,
+        Ranged = true,
+        RecoilDelay = 15,
+        Reloadtime = 30,
+        RunAnim = Run_Weapon2,
+        ShellFallSound = M1911CartridgeFall,
+        SoundGain = 1.5,
+        SoundRadius = 70,
+        SoundVolume = 50,
+        SplatBloodOnNoDeath = true,
+        SplatNumber = 3,
+        SplatSize = 3,
+        StopPower = 7.0,
+        SubCategory = Firearm,
+        SwingAmountBeforeImpact = 0.0,
+        SwingAnim = Handgun,
+        SwingSound = M1911Shoot,
+        Swingtime = 0.5,
+        ToHitModifier = 1.5,
+        UnequipSound = M1911UnEquip,
+        UseEndurance = false,
+        WeaponReloadType = handgun,
+        WeaponSprite = Pistol_1,
+        Tags = HasMetal;Firearm,
+    }
+	model Pistol_1
+	{
+		mesh = Pistol/Pistol|Pistol_1,
+		texture = GunTexture/Pistol_1_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.1467 -0.0268,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 -0.0039 -0.0817,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0000 -0.0123,
+			rotate = -155.7028 -0.6117 -180.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 -0.0084 -0.0512,
+			rotate = 180.0000 -2.8266 180.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 0.0113 0.0000,
+			rotate = 0.0000 2.1964 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 -0.0134 0.0628,
+			rotate = -180.0000 -0.2019 180.0000,
+		}
+	}
+	item Pistol_2
+	{
+		DisplayCategory = Weapon,
+        Type = Weapon,
+        Weight = 1.5,
+        Icon = Pistol_2,
+        AimingPerkCritModifier = 6,
+        AimingPerkHitChanceModifier = 4,
+        AimingPerkMinAngleModifier = 0.05,
+        AimingPerkRangeModifier = 0,
+        AimReleaseSound = M1911AimRelease,
+        Aimingtime = 25,
+        AmmoBox = Base.Bullets45Box,
+        AmmoType = Base.Bullets45,
+        AttachmentType = Holster,
+        BreakSound = M1911Break,
+        BringToBearSound = M1911BringToBear,
+        ClickSound = M1911Jam,
+        ClipSize = 15,
+        ConditionLowerChanceOneIn = 200,
+        ConditionMax = 10,
+        CritDmgMultiplier = 4.0,
+        CriticalChance = 20.0,
+        DoorDamage = 5,
+        DropSound = M1911Drop,
+        EjectAmmoSound = M1911EjectAmmo,
+        EjectAmmoStartSound = M1911EjectAmmoStart,
+        EjectAmmoStopSound = M1911EjectAmmoStop,
+        EquipSound = M1911Equip,
+        HitChance = 50,
+        HitSound = BulletImpact,
+        ImpactSound = null,
+        InsertAmmoSound = M1911InsertAmmo,
+        InsertAmmoStartSound = M1911InsertAmmoStart,
+        InsertAmmoStopSound = M1911InsertAmmoStop,
+        IsAimedFirearm = true,
+        JamGunChance = 1,
+        KnockBackOnNoDeath = true,
+        KnockdownMod = 2.0,
+        MagazineType = Base.45Clip,
+        MaxAmmo = 7,
+        MaxDamage = 1.2,
+        MaxHitcount = 1,
+        MaxRange = 12.0,
+        MinSightRange = 2,
+        MaxSightRange = 6.0,
+        MetalValue = 30.0,
+        MinAngle = 0.95,
+        MinDamage = 0.9,
+        MinRange = 0.61,
+        MinimumSwingtime = 0.5,
+        MultipleHitConditionAffected = false,
+        MuzzleFlashModelKey = muzzle_flash_handgun02,
+        NPCSoundBoost = 1.5,
+        Projectilecount = 1,
+        PushBackMod = 0.3,
+        RackSound = M1911Rack,
+        Ranged = true,
+        RecoilDelay = 15,
+        Reloadtime = 30,
+        RunAnim = Run_Weapon2,
+        ShellFallSound = M1911CartridgeFall,
+        SoundGain = 1.5,
+        SoundRadius = 70,
+        SoundVolume = 50,
+        SplatBloodOnNoDeath = true,
+        SplatNumber = 3,
+        SplatSize = 3,
+        StopPower = 7.0,
+        SubCategory = Firearm,
+        SwingAmountBeforeImpact = 0.0,
+        SwingAnim = Handgun,
+        SwingSound = M1911Shoot,
+        Swingtime = 0.5,
+        ToHitModifier = 1.5,
+        UnequipSound = M1911UnEquip,
+        UseEndurance = false,
+        WeaponReloadType = handgun,
+        WeaponSprite = Pistol_2,
+        Tags = HasMetal;Firearm,
+    }
+	model Pistol_2
+	{
+		mesh = Pistol/Pistol|Pistol_2,
+		texture = GunTexture/Pistol_2_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.1467 -0.0268,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 -0.0121 0.0193,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 -0.0100 0.0050,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0229 0.0315,
+			rotate = -155.7028 -0.6117 -180.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 -0.2207 0.0084,
+			rotate = 180.0000 -2.8266 180.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 -0.0999 -0.0052,
+			rotate = 0.0000 2.1964 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 -0.0134 0.0628,
+			rotate = -180.0000 -0.2019 180.0000,
+		}
+	}
+	item Pistol_3
+	{
+		DisplayCategory = Weapon,
+        Type = Weapon,
+        Weight = 1.5,
+        Icon = Pistol_3,
+        AimingPerkCritModifier = 6,
+        AimingPerkHitChanceModifier = 4,
+        AimingPerkMinAngleModifier = 0.05,
+        AimingPerkRangeModifier = 0,
+        AimReleaseSound = M1911AimRelease,
+        Aimingtime = 25,
+        AmmoBox = Base.Bullets45Box,
+        AmmoType = Base.Bullets45,
+        AttachmentType = Holster,
+        BreakSound = M1911Break,
+        BringToBearSound = M1911BringToBear,
+        ClickSound = M1911Jam,
+        ClipSize = 15,
+        ConditionLowerChanceOneIn = 200,
+        ConditionMax = 10,
+        CritDmgMultiplier = 4.0,
+        CriticalChance = 20.0,
+        DoorDamage = 5,
+        DropSound = M1911Drop,
+        EjectAmmoSound = M1911EjectAmmo,
+        EjectAmmoStartSound = M1911EjectAmmoStart,
+        EjectAmmoStopSound = M1911EjectAmmoStop,
+        EquipSound = M1911Equip,
+        HitChance = 50,
+        HitSound = BulletImpact,
+        ImpactSound = null,
+        InsertAmmoSound = M1911InsertAmmo,
+        InsertAmmoStartSound = M1911InsertAmmoStart,
+        InsertAmmoStopSound = M1911InsertAmmoStop,
+        IsAimedFirearm = true,
+        JamGunChance = 1,
+        KnockBackOnNoDeath = true,
+        KnockdownMod = 2.0,
+        MagazineType = Base.45Clip,
+        MaxAmmo = 7,
+        MaxDamage = 1.2,
+        MaxHitcount = 1,
+        MaxRange = 12.0,
+        MinSightRange = 2,
+        MaxSightRange = 6.0,
+        MetalValue = 30.0,
+        MinAngle = 0.95,
+        MinDamage = 0.9,
+        MinRange = 0.61,
+        MinimumSwingtime = 0.5,
+        MultipleHitConditionAffected = false,
+        MuzzleFlashModelKey = muzzle_flash_handgun02,
+        NPCSoundBoost = 1.5,
+        Projectilecount = 1,
+        PushBackMod = 0.3,
+        RackSound = M1911Rack,
+        Ranged = true,
+        RecoilDelay = 15,
+        Reloadtime = 30,
+        RunAnim = Run_Weapon2,
+        ShellFallSound = M1911CartridgeFall,
+        SoundGain = 1.5,
+        SoundRadius = 70,
+        SoundVolume = 50,
+        SplatBloodOnNoDeath = true,
+        SplatNumber = 3,
+        SplatSize = 3,
+        StopPower = 7.0,
+        SubCategory = Firearm,
+        SwingAmountBeforeImpact = 0.0,
+        SwingAnim = Handgun,
+        SwingSound = M1911Shoot,
+        Swingtime = 0.5,
+        ToHitModifier = 1.5,
+        UnequipSound = M1911UnEquip,
+        UseEndurance = false,
+        WeaponReloadType = handgun,
+        WeaponSprite = Pistol_3,
+        Tags = HasMetal;Firearm,
+    }
+	model Pistol_3
+	{
+		mesh = Pistol/Pistol|Pistol_3,
+		texture = GunTexture/Pistol_3_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.1467 -0.0268,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 -0.0121 0.0193,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 -0.0100 0.0050,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0229 0.0315,
+			rotate = -155.7028 -0.6117 -180.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 -0.2207 0.0084,
+			rotate = 180.0000 -2.8266 180.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 -0.0999 -0.0052,
+			rotate = 0.0000 2.1964 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 -0.0134 0.0628,
+			rotate = -180.0000 -0.2019 180.0000,
+		}
+	}
+	item Pistol_4
+	{
+		DisplayCategory = Weapon,
+        Type = Weapon,
+        Weight = 1.5,
+        Icon = Pistol_4,
+        AimingPerkCritModifier = 6,
+        AimingPerkHitChanceModifier = 4,
+        AimingPerkMinAngleModifier = 0.05,
+        AimingPerkRangeModifier = 0,
+        AimReleaseSound = M1911AimRelease,
+        Aimingtime = 25,
+        AmmoBox = Base.Bullets45Box,
+        AmmoType = Base.Bullets45,
+        AttachmentType = Holster,
+        BreakSound = M1911Break,
+        BringToBearSound = M1911BringToBear,
+        ClickSound = M1911Jam,
+        ClipSize = 15,
+        ConditionLowerChanceOneIn = 200,
+        ConditionMax = 10,
+        CritDmgMultiplier = 4.0,
+        CriticalChance = 20.0,
+        DoorDamage = 5,
+        DropSound = M1911Drop,
+        EjectAmmoSound = M1911EjectAmmo,
+        EjectAmmoStartSound = M1911EjectAmmoStart,
+        EjectAmmoStopSound = M1911EjectAmmoStop,
+        EquipSound = M1911Equip,
+        HitChance = 50,
+        HitSound = BulletImpact,
+        ImpactSound = null,
+        InsertAmmoSound = M1911InsertAmmo,
+        InsertAmmoStartSound = M1911InsertAmmoStart,
+        InsertAmmoStopSound = M1911InsertAmmoStop,
+        IsAimedFirearm = true,
+        JamGunChance = 1,
+        KnockBackOnNoDeath = true,
+        KnockdownMod = 2.0,
+        MagazineType = Base.45Clip,
+        MaxAmmo = 7,
+        MaxDamage = 1.2,
+        MaxHitcount = 1,
+        MaxRange = 12.0,
+        MinSightRange = 2,
+        MaxSightRange = 6.0,
+        MetalValue = 30.0,
+        MinAngle = 0.95,
+        MinDamage = 0.9,
+        MinRange = 0.61,
+        MinimumSwingtime = 0.5,
+        MultipleHitConditionAffected = false,
+        MuzzleFlashModelKey = muzzle_flash_handgun02,
+        NPCSoundBoost = 1.5,
+        Projectilecount = 1,
+        PushBackMod = 0.3,
+        RackSound = M1911Rack,
+        Ranged = true,
+        RecoilDelay = 15,
+        Reloadtime = 30,
+        RunAnim = Run_Weapon2,
+        ShellFallSound = M1911CartridgeFall,
+        SoundGain = 1.5,
+        SoundRadius = 70,
+        SoundVolume = 50,
+        SplatBloodOnNoDeath = true,
+        SplatNumber = 3,
+        SplatSize = 3,
+        StopPower = 7.0,
+        SubCategory = Firearm,
+        SwingAmountBeforeImpact = 0.0,
+        SwingAnim = Handgun,
+        SwingSound = M1911Shoot,
+        Swingtime = 0.5,
+        ToHitModifier = 1.5,
+        UnequipSound = M1911UnEquip,
+        UseEndurance = false,
+        WeaponReloadType = handgun,
+        WeaponSprite = Pistol_4,
+        Tags = HasMetal;Firearm,
+    }
+	model Pistol_4
+	{
+		mesh = Pistol/Pistol|Pistol_4,
+		texture = GunTexture/Pistol_4_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.1467 -0.0268,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 -0.0121 0.0193,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 -0.0100 0.0050,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0229 0.0315,
+			rotate = -155.7028 -0.6117 -180.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 -0.2207 0.0084,
+			rotate = 180.0000 -2.8266 180.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 -0.0999 -0.0052,
+			rotate = 0.0000 2.1964 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 -0.0134 0.0628,
+			rotate = -180.0000 -0.2019 180.0000,
+		}
+	}
+	item Pistol_5
+	{
+		DisplayCategory = Weapon,
+        Type = Weapon,
+        Weight = 1.5,
+        Icon = Pistol_5,
+        AimingPerkCritModifier = 6,
+        AimingPerkHitChanceModifier = 4,
+        AimingPerkMinAngleModifier = 0.05,
+        AimingPerkRangeModifier = 0,
+        AimReleaseSound = M1911AimRelease,
+        Aimingtime = 25,
+        AmmoBox = Base.Bullets45Box,
+        AmmoType = Base.Bullets45,
+        AttachmentType = Holster,
+        BreakSound = M1911Break,
+        BringToBearSound = M1911BringToBear,
+        ClickSound = M1911Jam,
+        ClipSize = 15,
+        ConditionLowerChanceOneIn = 200,
+        ConditionMax = 10,
+        CritDmgMultiplier = 4.0,
+        CriticalChance = 20.0,
+        DoorDamage = 5,
+        DropSound = M1911Drop,
+        EjectAmmoSound = M1911EjectAmmo,
+        EjectAmmoStartSound = M1911EjectAmmoStart,
+        EjectAmmoStopSound = M1911EjectAmmoStop,
+        EquipSound = M1911Equip,
+        HitChance = 50,
+        HitSound = BulletImpact,
+        ImpactSound = null,
+        InsertAmmoSound = M1911InsertAmmo,
+        InsertAmmoStartSound = M1911InsertAmmoStart,
+        InsertAmmoStopSound = M1911InsertAmmoStop,
+        IsAimedFirearm = true,
+        JamGunChance = 1,
+        KnockBackOnNoDeath = true,
+        KnockdownMod = 2.0,
+        MagazineType = Base.45Clip,
+        MaxAmmo = 7,
+        MaxDamage = 1.2,
+        MaxHitcount = 1,
+        MaxRange = 12.0,
+        MinSightRange = 2,
+        MaxSightRange = 6.0,
+        MetalValue = 30.0,
+        MinAngle = 0.95,
+        MinDamage = 0.9,
+        MinRange = 0.61,
+        MinimumSwingtime = 0.5,
+        MultipleHitConditionAffected = false,
+        MuzzleFlashModelKey = muzzle_flash_handgun02,
+        NPCSoundBoost = 1.5,
+        Projectilecount = 1,
+        PushBackMod = 0.3,
+        RackSound = M1911Rack,
+        Ranged = true,
+        RecoilDelay = 15,
+        Reloadtime = 30,
+        RunAnim = Run_Weapon2,
+        ShellFallSound = M1911CartridgeFall,
+        SoundGain = 1.5,
+        SoundRadius = 70,
+        SoundVolume = 50,
+        SplatBloodOnNoDeath = true,
+        SplatNumber = 3,
+        SplatSize = 3,
+        StopPower = 7.0,
+        SubCategory = Firearm,
+        SwingAmountBeforeImpact = 0.0,
+        SwingAnim = Handgun,
+        SwingSound = M1911Shoot,
+        Swingtime = 0.5,
+        ToHitModifier = 1.5,
+        UnequipSound = M1911UnEquip,
+        UseEndurance = false,
+        WeaponReloadType = handgun,
+        WeaponSprite = Pistol_5,
+        Tags = HasMetal;Firearm,
+    }
+	model Pistol_5
+	{
+		mesh = Pistol/Pistol|Pistol_5,
+		texture = GunTexture/Pistol_5_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.1467 -0.0268,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 -0.0121 0.0193,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 -0.0100 0.0050,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0229 0.0315,
+			rotate = -155.7028 -0.6117 -180.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 -0.2207 0.0084,
+			rotate = 180.0000 -2.8266 180.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 -0.0999 -0.0052,
+			rotate = 0.0000 2.1964 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 -0.0134 0.0628,
+			rotate = -180.0000 -0.2019 180.0000,
+		}
+	}
+	item Pistol_6
+	{
+		DisplayCategory = Weapon,
+        Type = Weapon,
+        Weight = 1.5,
+        Icon = Pistol_6,
+        AimingPerkCritModifier = 6,
+        AimingPerkHitChanceModifier = 4,
+        AimingPerkMinAngleModifier = 0.05,
+        AimingPerkRangeModifier = 0,
+        AimReleaseSound = M1911AimRelease,
+        Aimingtime = 25,
+        AmmoBox = Base.Bullets45Box,
+        AmmoType = Base.Bullets45,
+        AttachmentType = Holster,
+        BreakSound = M1911Break,
+        BringToBearSound = M1911BringToBear,
+        ClickSound = M1911Jam,
+        ClipSize = 15,
+        ConditionLowerChanceOneIn = 200,
+        ConditionMax = 10,
+        CritDmgMultiplier = 4.0,
+        CriticalChance = 20.0,
+        DoorDamage = 5,
+        DropSound = M1911Drop,
+        EjectAmmoSound = M1911EjectAmmo,
+        EjectAmmoStartSound = M1911EjectAmmoStart,
+        EjectAmmoStopSound = M1911EjectAmmoStop,
+        EquipSound = M1911Equip,
+        HitChance = 50,
+        HitSound = BulletImpact,
+        ImpactSound = null,
+        InsertAmmoSound = M1911InsertAmmo,
+        InsertAmmoStartSound = M1911InsertAmmoStart,
+        InsertAmmoStopSound = M1911InsertAmmoStop,
+        IsAimedFirearm = true,
+        JamGunChance = 1,
+        KnockBackOnNoDeath = true,
+        KnockdownMod = 2.0,
+        MagazineType = Base.45Clip,
+        MaxAmmo = 7,
+        MaxDamage = 1.2,
+        MaxHitcount = 1,
+        MaxRange = 12.0,
+        MinSightRange = 2,
+        MaxSightRange = 6.0,
+        MetalValue = 30.0,
+        MinAngle = 0.95,
+        MinDamage = 0.9,
+        MinRange = 0.61,
+        MinimumSwingtime = 0.5,
+        MultipleHitConditionAffected = false,
+        MuzzleFlashModelKey = muzzle_flash_handgun02,
+        NPCSoundBoost = 1.5,
+        Projectilecount = 1,
+        PushBackMod = 0.3,
+        RackSound = M1911Rack,
+        Ranged = true,
+        RecoilDelay = 15,
+        Reloadtime = 30,
+        RunAnim = Run_Weapon2,
+        ShellFallSound = M1911CartridgeFall,
+        SoundGain = 1.5,
+        SoundRadius = 70,
+        SoundVolume = 50,
+        SplatBloodOnNoDeath = true,
+        SplatNumber = 3,
+        SplatSize = 3,
+        StopPower = 7.0,
+        SubCategory = Firearm,
+        SwingAmountBeforeImpact = 0.0,
+        SwingAnim = Handgun,
+        SwingSound = M1911Shoot,
+        Swingtime = 0.5,
+        ToHitModifier = 1.5,
+        UnequipSound = M1911UnEquip,
+        UseEndurance = false,
+        WeaponReloadType = handgun,
+        WeaponSprite = Pistol_6,
+        Tags = HasMetal;Firearm,
+    }
+	model Pistol_6
+	{
+		mesh = Pistol/Pistol|Pistol_6,
+		texture = GunTexture/Pistol_6_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.1467 -0.0268,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 -0.0121 0.0193,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 -0.0100 0.0050,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0229 0.0315,
+			rotate = -155.7028 -0.6117 -180.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 -0.2207 0.0084,
+			rotate = 180.0000 -2.8266 180.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 -0.0999 -0.0052,
+			rotate = 0.0000 2.1964 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 -0.0134 0.0628,
+			rotate = -180.0000 -0.2019 180.0000,
+		}
+	}
+	item Pistol_9
+	{
+		DisplayCategory = Weapon,
+        Type = Weapon,
+        Weight = 1.5,
+        Icon = Pistol_9,
+        AimingPerkCritModifier = 6,
+        AimingPerkHitChanceModifier = 4,
+        AimingPerkMinAngleModifier = 0.05,
+        AimingPerkRangeModifier = 0,
+        AimReleaseSound = M1911AimRelease,
+        Aimingtime = 25,
+        AmmoBox = Base.Bullets45Box,
+        AmmoType = Base.Bullets45,
+        AttachmentType = Holster,
+        BreakSound = M1911Break,
+        BringToBearSound = M1911BringToBear,
+        ClickSound = M1911Jam,
+        ClipSize = 15,
+        ConditionLowerChanceOneIn = 200,
+        ConditionMax = 10,
+        CritDmgMultiplier = 4.0,
+        CriticalChance = 20.0,
+        DoorDamage = 5,
+        DropSound = M1911Drop,
+        EjectAmmoSound = M1911EjectAmmo,
+        EjectAmmoStartSound = M1911EjectAmmoStart,
+        EjectAmmoStopSound = M1911EjectAmmoStop,
+        EquipSound = M1911Equip,
+        HitChance = 50,
+        HitSound = BulletImpact,
+        ImpactSound = null,
+        InsertAmmoSound = M1911InsertAmmo,
+        InsertAmmoStartSound = M1911InsertAmmoStart,
+        InsertAmmoStopSound = M1911InsertAmmoStop,
+        IsAimedFirearm = true,
+        JamGunChance = 1,
+        KnockBackOnNoDeath = true,
+        KnockdownMod = 2.0,
+        MagazineType = Base.45Clip,
+        MaxAmmo = 7,
+        MaxDamage = 1.2,
+        MaxHitcount = 1,
+        MaxRange = 12.0,
+        MinSightRange = 2,
+        MaxSightRange = 6.0,
+        MetalValue = 30.0,
+        MinAngle = 0.95,
+        MinDamage = 0.9,
+        MinRange = 0.61,
+        MinimumSwingtime = 0.5,
+        MultipleHitConditionAffected = false,
+        MuzzleFlashModelKey = muzzle_flash_handgun02,
+        NPCSoundBoost = 1.5,
+        Projectilecount = 1,
+        PushBackMod = 0.3,
+        RackSound = M1911Rack,
+        Ranged = true,
+        RecoilDelay = 15,
+        Reloadtime = 30,
+        RunAnim = Run_Weapon2,
+        ShellFallSound = M1911CartridgeFall,
+        SoundGain = 1.5,
+        SoundRadius = 70,
+        SoundVolume = 50,
+        SplatBloodOnNoDeath = true,
+        SplatNumber = 3,
+        SplatSize = 3,
+        StopPower = 7.0,
+        SubCategory = Firearm,
+        SwingAmountBeforeImpact = 0.0,
+        SwingAnim = Handgun,
+        SwingSound = M1911Shoot,
+        Swingtime = 0.5,
+        ToHitModifier = 1.5,
+        UnequipSound = M1911UnEquip,
+        UseEndurance = false,
+        WeaponReloadType = handgun,
+        WeaponSprite = Pistol_9,
+        Tags = HasMetal;Firearm,
+    }
+	model Pistol_9
+	{
+		mesh = Pistol/Pistol|Pistol_9,
+		texture = GunTexture/Pistol_9_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.1665 -0.0268,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 -0.0517 -0.0289,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 0.0463 0.0108,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0229 0.0315,
+			rotate = -155.7028 -0.6117 -180.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 0.0018 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0218 0.0246 -0.0115,
+			rotate = 180.0000 89.6363 180.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 -0.0134 0.0628,
+			rotate = -180.0000 -0.2019 180.0000,
+		}
+	}
+	item Pistol_11
+	{
+		DisplayCategory = Weapon,
+        Type = Weapon,
+        Weight = 1.5,
+        Icon = Pistol_11,
+        AimingPerkCritModifier = 6,
+        AimingPerkHitChanceModifier = 4,
+        AimingPerkMinAngleModifier = 0.05,
+        AimingPerkRangeModifier = 0,
+        AimReleaseSound = M1911AimRelease,
+        Aimingtime = 25,
+        AmmoBox = Base.Bullets45Box,
+        AmmoType = Base.Bullets45,
+        AttachmentType = Holster,
+        BreakSound = M1911Break,
+        BringToBearSound = M1911BringToBear,
+        ClickSound = M1911Jam,
+        ClipSize = 15,
+        ConditionLowerChanceOneIn = 200,
+        ConditionMax = 10,
+        CritDmgMultiplier = 4.0,
+        CriticalChance = 20.0,
+        DoorDamage = 5,
+        DropSound = M1911Drop,
+        EjectAmmoSound = M1911EjectAmmo,
+        EjectAmmoStartSound = M1911EjectAmmoStart,
+        EjectAmmoStopSound = M1911EjectAmmoStop,
+        EquipSound = M1911Equip,
+        HitChance = 50,
+        HitSound = BulletImpact,
+        ImpactSound = null,
+        InsertAmmoSound = M1911InsertAmmo,
+        InsertAmmoStartSound = M1911InsertAmmoStart,
+        InsertAmmoStopSound = M1911InsertAmmoStop,
+        IsAimedFirearm = true,
+        JamGunChance = 1,
+        KnockBackOnNoDeath = true,
+        KnockdownMod = 2.0,
+        MagazineType = Base.45Clip,
+        MaxAmmo = 7,
+        MaxDamage = 1.2,
+        MaxHitcount = 1,
+        MaxRange = 12.0,
+        MinSightRange = 2,
+        MaxSightRange = 6.0,
+        MetalValue = 30.0,
+        MinAngle = 0.95,
+        MinDamage = 0.9,
+        MinRange = 0.61,
+        MinimumSwingtime = 0.5,
+        MultipleHitConditionAffected = false,
+        MuzzleFlashModelKey = muzzle_flash_handgun02,
+        NPCSoundBoost = 1.5,
+        Projectilecount = 1,
+        PushBackMod = 0.3,
+        RackSound = M1911Rack,
+        Ranged = true,
+        RecoilDelay = 15,
+        Reloadtime = 30,
+        RunAnim = Run_Weapon2,
+        ShellFallSound = M1911CartridgeFall,
+        SoundGain = 1.5,
+        SoundRadius = 70,
+        SoundVolume = 50,
+        SplatBloodOnNoDeath = true,
+        SplatNumber = 3,
+        SplatSize = 3,
+        StopPower = 7.0,
+        SubCategory = Firearm,
+        SwingAmountBeforeImpact = 0.0,
+        SwingAnim = Handgun,
+        SwingSound = M1911Shoot,
+        Swingtime = 0.5,
+        ToHitModifier = 1.5,
+        UnequipSound = M1911UnEquip,
+        UseEndurance = false,
+        WeaponReloadType = handgun,
+        WeaponSprite = Pistol_11,
+        Tags = HasMetal;Firearm,
+    }
+	model Pistol_11
+	{
+		mesh = Pistol/Pistol|Pistol_11,
+		texture = GunTexture/Pistol_11_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.1467 -0.0268,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 -0.0100 0.0050,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0229 0.0315,
+			rotate = -155.7028 -0.6117 -180.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 -0.0096 0.0020,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 -0.0134 0.0628,
+			rotate = -180.0000 -0.2019 180.0000,
+		}
+	}
+	item Pistol_13
+	{
+		DisplayCategory = Weapon,
+        Type = Weapon,
+        Weight = 1.5,
+        Icon = Pistol_13,
+        AimingPerkCritModifier = 6,
+        AimingPerkHitChanceModifier = 4,
+        AimingPerkMinAngleModifier = 0.05,
+        AimingPerkRangeModifier = 0,
+        AimReleaseSound = M1911AimRelease,
+        Aimingtime = 25,
+        AmmoBox = Base.Bullets45Box,
+        AmmoType = Base.Bullets45,
+        AttachmentType = Holster,
+        BreakSound = M1911Break,
+        BringToBearSound = M1911BringToBear,
+        ClickSound = M1911Jam,
+        ClipSize = 15,
+        ConditionLowerChanceOneIn = 200,
+        ConditionMax = 10,
+        CritDmgMultiplier = 4.0,
+        CriticalChance = 20.0,
+        DoorDamage = 5,
+        DropSound = M1911Drop,
+        EjectAmmoSound = M1911EjectAmmo,
+        EjectAmmoStartSound = M1911EjectAmmoStart,
+        EjectAmmoStopSound = M1911EjectAmmoStop,
+        EquipSound = M1911Equip,
+        HitChance = 50,
+        HitSound = BulletImpact,
+        ImpactSound = null,
+        InsertAmmoSound = M1911InsertAmmo,
+        InsertAmmoStartSound = M1911InsertAmmoStart,
+        InsertAmmoStopSound = M1911InsertAmmoStop,
+        IsAimedFirearm = true,
+        JamGunChance = 1,
+        KnockBackOnNoDeath = true,
+        KnockdownMod = 2.0,
+        MagazineType = Base.45Clip,
+        MaxAmmo = 7,
+        MaxDamage = 1.2,
+        MaxHitcount = 1,
+        MaxRange = 12.0,
+        MinSightRange = 2,
+        MaxSightRange = 6.0,
+        MetalValue = 30.0,
+        MinAngle = 0.95,
+        MinDamage = 0.9,
+        MinRange = 0.61,
+        MinimumSwingtime = 0.5,
+        MultipleHitConditionAffected = false,
+        MuzzleFlashModelKey = muzzle_flash_handgun02,
+        NPCSoundBoost = 1.5,
+        Projectilecount = 1,
+        PushBackMod = 0.3,
+        RackSound = M1911Rack,
+        Ranged = true,
+        RecoilDelay = 15,
+        Reloadtime = 30,
+        RunAnim = Run_Weapon2,
+        ShellFallSound = M1911CartridgeFall,
+        SoundGain = 1.5,
+        SoundRadius = 70,
+        SoundVolume = 50,
+        SplatBloodOnNoDeath = true,
+        SplatNumber = 3,
+        SplatSize = 3,
+        StopPower = 7.0,
+        SubCategory = Firearm,
+        SwingAmountBeforeImpact = 0.0,
+        SwingAnim = Handgun,
+        SwingSound = M1911Shoot,
+        Swingtime = 0.5,
+        ToHitModifier = 1.5,
+        UnequipSound = M1911UnEquip,
+        UseEndurance = false,
+        WeaponReloadType = handgun,
+        WeaponSprite = Pistol_13,
+        Tags = HasMetal;Firearm,
+    }
+	model Pistol_13
+	{
+		mesh = Pistol/Pistol|Pistol_13,
+		texture = GunTexture/Pistol_13_tex,
+
+		attachment world
+		{
+			offset = -0.0300 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.1467 -0.0268,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope
+		{
+			offset = 0.0000 -0.0121 0.0193,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Light
+		{
+			offset = 0.0000 -0.0100 0.0050,
+			rotate = 0.0000 180.0000 0.0000,
+		}
+
+		attachment Clip
+		{
+			offset = 0.0000 0.0229 0.0315,
+			rotate = -155.7028 -0.6117 -180.0000,
+		}
+
+		attachment Canon
+		{
+			offset = 0.0000 -0.2207 0.0084,
+			rotate = 180.0000 -2.8266 180.0000,
+		}
+
+		attachment Laser
+		{
+			offset = 0.0000 -0.0999 -0.0052,
+			rotate = 0.0000 2.1964 0.0000,
+		}
+
+		attachment Stock
+		{
+			offset = 0.0000 -0.0134 0.0628,
+			rotate = -180.0000 -0.2019 180.0000,
+		}
+	}
+}

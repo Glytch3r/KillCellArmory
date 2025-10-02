@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fileGuidTable>
+	<files>
+		<path>media/clothing/clothingItems/RE_Jacket.xml</path>
+		<guid>e8c2a7b1-4f5a-4e7c-bc2d-2f3e6a1c9d8f</guid>
+	</files>
+		<files>
+		<path>media/clothing/clothingItems/Vest_Camo.xml</path>
+		<guid>e7b2c8f4-9a1d-4c3e-bd2a-3f8e7a6c1f45</guid>
+	</files>
+</fileGuidTable>

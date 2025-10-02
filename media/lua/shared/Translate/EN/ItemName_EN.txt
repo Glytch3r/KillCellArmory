@@ -1,0 +1,43 @@
+ItemName_EN  =  {
+
+    ItemName_Base.M4A1 = "M4 URGI 11.5",
+    ItemName_Base.M4A1_black = "M4 black URGI 11.5",
+    ItemName_Base.M4A1_tan = "M4 tan URGI 11.5",
+    ItemName_Base.HK416_Vanguard_black_tan = "HK416 Vanguard URGI 11.5",
+    ItemName_Base.HK416_Vanguard_tan = "HK416 Vanguard URGI 11.5",
+    ItemName_Base.HK416_Vanguard_black = "HK416 Vanguard black URGI 11.5",
+    ItemName_Base.Sig_MCX_tan = "Sig MCX CSAW Tan",
+    ItemName_Base.Sig_MCX_black = "Sig MCX CSAW Black",
+    ItemName_Base.Sig_MCX_LVAW = "Sig MCX LVAW Tan",
+    ItemName_Base.Sig_MCX_LVAW_black = "Sig MCX LVAW Black",
+
+    ItemName_Gunpart.M4A1_aimpoint_magnifer_tan = "Aimpoint Magnifer Scope",
+    ItemName_Gunpart.M4A1_aimpoint_tan = "Aimpoint Scope",
+    ItemName_Gunpart.M4A1_eotech_magnifer = "Eotech Magnifer Scope",
+    ItemName_Gunpart.M4A1_eotech_vudu = "Eotech Vudu Scope",
+    ItemName_Gunpart.M4A1_specter = "Specter Scope",
+    ItemName_Gunpart.Aimpoint_laser = "Aimpoint Laser Scope",
+    ItemName_Gunpart.Eotech_black = "Eotech Black Scope",
+    ItemName_Gunpart.Eotech_tan = "Eotech Tan Scope",
+    ItemName_Gunpart.Leopold_combo = "Leopold Combo Scope",
+    ItemName_Gunpart.NightForce = "Night Force Scope",
+    ItemName_Gunpart.NightForce_reddot = "Night Force and Reddot Scope",
+    ItemName_Gunpart.Vortex_black = "Vortex Black Scope",
+
+    ItemName_Gunpart.M4A1_suppressor_tan = "M4A1 Suppressor Tan",
+    ItemName_Gunpart.M4A1_suppressor_black = "M4A1 Suppressor Black",
+    ItemName_Gunpart.Sig_suppressor = "Sig Suppressor",
+    
+    ItemName_Gunpart.AngleGrip = "Angle Grip",
+    ItemName_Gunpart.Grip_1 = "Grip 1",
+    ItemName_Gunpart.Grip_2 = "Grip 2",
+    ItemName_Gunpart.Grip_3 = "Grip 3",
+    ItemName_Gunpart.Grip_4 = "Grip 4",
+
+    ItemName_Base.556Drum_60rnd = "Drum mag 556x45 60round",
+    ItemName_Base.556Drum_100rnd = "Drum mag 556x45 100round",
+
+    ItemName_Gunpart.PEQ15 = "PEQ15 Laser and flashlight",
+
+    
+}

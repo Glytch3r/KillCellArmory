@@ -1,0 +1,47 @@
+module Base
+{
+    item RE_jacket                                                                                                                                   
+    {
+        DisplayCategory = Clothing,
+        Type = Clothing,
+        DisplayName = RE Jacket,
+        ClothingItem = RE_jacket,
+        BodyLocation = Jacket,
+        Icon = RE_jacket,
+        BloodLocation = Jacket,
+        CanHaveHoles    = false,
+        BiteDefense = 76,
+        ScratchDefense = 100,
+        NeckProtectionModifier = 1,
+        Insulation = 0.5,
+        WindResistance = 0.85,
+        FabricType = Leather,
+        WaterResistance = 0.85,
+        Weight = 1,
+
+        ToolTip = Pirula,                                                                                                        
+    }
+
+    item Vest_Camo
+	{
+		DisplayName = Bulletproof Vest - Camo,
+		DisplayCategory = ProtectiveGear,
+		Type = Clothing,
+		Icon = KSPD,
+		BiteDefense = 30,
+		BloodLocation = ShirtNoSleeves,
+		BodyLocation = TorsoExtraVestBullet,
+		BulletDefense = 100,
+		ClothingItem = Vest_Camo,
+		Insulation = 0.65,
+		ScratchDefense = 55,
+		WindResistance = 0.30,
+		WorldStaticModel = BulletVest_Ground,
+		DamagedSound = ArmourBreakKevlar,
+		Weight = 5, /* it's significant body armor with 100% bullet defense */
+		DiscomfortModifier = 0.25,
+		ResearchableRecipes = MakeForearmBulletproofVestArmor;MakeShinBulletproofVestArmor;MakeThighBulletproofVestArmor,
+		Tags = PickAramidThread,
+		ToolTip = highly protective vest,
+	}
+}
