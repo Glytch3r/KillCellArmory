@@ -2,6 +2,8 @@
 <animNode x_extends="aim_default.xml">
 	<m_Name>AltAnimIdleAim</m_Name>
 	<m_AnimName>AltAnimIdleAim</m_AnimName>
+	<!-- <m_AnimName>AltAnimIdleAimRifle</m_AnimName> -->
+
 
 	<m_blendInTime>1.1</m_blendInTime>
 	<m_BlendTime>0.30</m_BlendTime>

@@ -86,36 +86,34 @@ module Base
         StopPower = 2,
         WorldRender = TRUE,
         Tags = HasMetal;Firearm,
-        MuzzleFlashModelKey = muzzle_flash_assault_rifle,
-        
-        ModelWeaponPart = Gunpart.M4A1_aimpoint_magnifer_tan Gunpart.M4A1_aimpoint_magnifer_tan Scope Scope,
-        ModelWeaponPart = Gunpart.M4A1_aimpoint_tan Gunpart.M4A1_aimpoint_tan Scope Scope,
-        ModelWeaponPart = Gunpart.M4A1_M4A1_eotech_magnifer Gunpart.M4A1_eotech_magnifer Scope Scope,
-        ModelWeaponPart = Gunpart.M4A1_eotech_vudu Gunpart.M4A1_eotech_vudu Scope Scope,
-        ModelWeaponPart = Gunpart.M4A1_specter Gunpart.M4A1_specter Scope Scope,
-        ModelWeaponPart = Gunpart.Aimpoint_laser Gunpart.Aimpoint_laser Scope Scope,
-        ModelWeaponPart = Gunpart.Eotech_black Gunpart.Eotech_black Scope Scope,
-        ModelWeaponPart = Gunpart.Eotech_tan Gunpart.Eotech_tan Scope Scope,
-        ModelWeaponPart = Gunpart.Leopold_combo Gunpart.Leopold_combo Scope Scope,
-        ModelWeaponPart = Gunpart.NightForce Gunpart.NightForce Scope Scope,
-        ModelWeaponPart = Gunpart.NightForce_reddot Gunpart.NightForce_reddot Scope Scope,
-        ModelWeaponPart = Gunpart.Vortex_black Gunpart.Vortex_black Scope Scope,
+        ModelWeaponPart = M4A1_aimpoint_magnifer_tan M4A1_aimpoint_magnifer_tan Scope Scope,
+        ModelWeaponPart = M4A1_aimpoint_tan M4A1_aimpoint_tan Scope Scope,
+        ModelWeaponPart = M4A1_M4A1_eotech_magnifer M4A1_eotech_magnifer Scope Scope,
+        ModelWeaponPart = M4A1_eotech_vudu M4A1_eotech_vudu Scope Scope,
+        ModelWeaponPart = M4A1_specter M4A1_specter Scope Scope,
+        ModelWeaponPart = Aimpoint_laser Aimpoint_laser Scope Scope,
+        ModelWeaponPart = Eotech_black Eotech_black Scope Scope,
+        ModelWeaponPart = Eotech_tan Eotech_tan Scope Scope,
+        ModelWeaponPart = Leopold_combo Leopold_combo Scope Scope,
+        ModelWeaponPart = NightForce NightForce Scope Scope,
+        ModelWeaponPart = NightForce_reddot NightForce_reddot Scope Scope,
+        ModelWeaponPart = Vortex_black Vortex_black Scope Scope,
 
-        ModelWeaponPart = Gunpart.M4A1_suppressor_tan Gunpart.M4A1_suppressor_tan Canon Canon,
-        ModelWeaponPart = Gunpart.M4A1_suppressor_black Gunpart.M4A1_suppressor_black Canon Canon,
-        ModelWeaponPart = Gunpart.Sig_suppressor Gunpart.Sig_suppressor Canon Canon,
+        ModelWeaponPart = M4A1_suppressor_tan M4A1_suppressor_tan Canon Canon,
+        ModelWeaponPart = M4A1_suppressor_black M4A1_suppressor_black Canon Canon,
+        ModelWeaponPart = Sig_suppressor Sig_suppressor Canon Canon,
 
-        ModelWeaponPart = Gunpart.PEQ15 Gunpart.PEQ15 Laser Laser,
+        ModelWeaponPart = PEQ15 PEQ15 Laser Laser,
 
-        ModelWeaponPart = Gunpart.AngleGrip Gunpart.AngleGrip Grip Grip,
-        ModelWeaponPart = Gunpart.Grip_1 Gunpart.Grip_1 Grip Grip,
-        ModelWeaponPart = Gunpart.Grip_2 Gunpart.Grip_2 Grip Grip,
-        ModelWeaponPart = Gunpart.Grip_3 Gunpart.Grip_3 Grip Grip,
-        ModelWeaponPart = Gunpart.Grip_4 Gunpart.Grip_4 Grip Grip,
+        ModelWeaponPart = AngleGrip AngleGrip Grip Grip,
+        ModelWeaponPart = Grip_1 Grip_1 Grip Grip,
+        ModelWeaponPart = Grip_2 Grip_2 Grip Grip,
+        ModelWeaponPart = Grip_3 Grip_3 Grip Grip,
+        ModelWeaponPart = Grip_4 Grip_4 Grip Grip,
 
-        ModelWeaponPart = Gunpart.Clip_mag_556_30rnd Gunpart.Clip_mag_556_30rnd Clip Clip,
-        ModelWeaponPart = Gunpart.Clip_drum_556_60rnd Gunpart.Clip_drum_556_60rnd Clip Clip,
-        ModelWeaponPart = Gunpart.Clip_drum_556_100rnd Gunpart.Clip_drum_556_100rnd Clip Clip,
+        ModelWeaponPart = Clip_mag_556_30rnd Clip_mag_556_30rnd Clip Clip,
+        ModelWeaponPart = Clip_drum_556_60rnd Clip_drum_556_60rnd Clip Clip,
+        ModelWeaponPart = Clip_drum_556_100rnd Clip_drum_556_100rnd Clip Clip,
     }
 	model M4_14_5
 	{
@@ -124,8 +122,8 @@ module Base
 
 		attachment world
 		{
-			offset = -0.0300 0.0000 0.0000,
-			rotate = 0.0000 0.0000 0.0000,
+			offset = 0.0120 0.1500 0.0000,
+			rotate = 180.0000 0.0000 180.0000,
 		}
 
 		attachment muzzle

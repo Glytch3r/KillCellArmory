@@ -1,10 +1,7 @@
-module Gunpart{
-    Imports
-    {
-        Base,
-    }
-	item AngleGrip
-    {
+module Base{
+    
+    item AngleGrip{
+
         Type = WeaponPart,
         DisplayName = AngleGrip,
         Icon = M4A1_angle_grip,

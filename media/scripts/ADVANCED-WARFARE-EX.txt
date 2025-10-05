@@ -1,0 +1,918 @@
+module Base {
+
+
+
+
+
+
+item DBAL_LASER
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =DBAL Laser Module,
+Icon = DBAL,
+Weight = 0.3,
+WeightModifier = 0.3,
+HitChanceModifier = 80,
+RecoilDelayModifier = -0.2,
+AimingTimeModifier = -6,
+MaxRangeModifier = 10,
+MountOn = Magpul_P10R;
+R870FPDB_ADV;
+M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+Serbu_Shawty;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+AUG_A3_ADVW;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+XM_2010_ESR_ADVW;
+M4X_SPECTRE_ADVW;
+MP5_A1_INDIX;
+M249saw_ADVW;
+R870FPDB_MAGNUM;
+Magpul_P10R_22LR;
+SIG_MPX;
+AN_94_ABAKAN;
+Benelli_RX90;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Stock,
+WorldStaticModel = DBAL_LASER,
+StaticModel = DBAL_LASER,
+MetalValue= 55,
+/* */                                                                                                                                     }
+
+item RMR_MINI
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Trijicon] RMR Sight,
+Icon = RMR_CC,
+Weight = 0.1,
+WeightModifier = 0.1,
+MaxRangeModifier = 14,
+HitChanceModifier = 32,
+AimingTimeModifier = -5,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+R870FPDB_MAGNUM;
+Serbu_Shawty;
+Benelli_RX90;
+Magpul_P10R_22LR;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+SIG_MPX;
+XM_2010_ESR_ADVW;
+AN_94_ABAKAN;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+AUG_A3_ADVW;
+M249saw_ADVW;
+M4X_SPECTRE_ADVW;
+MP5_A1_INDIX;
+SIG_SG_550_EVO;
+SIG_SG_550_C1_EVO;
+SIG_SG_550_C2_EVO;
+Magpul_P10R;
+R870FPDB_ADV;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Aimpoint][Short Range] Sight,
+MetalValue= 100,
+StaticModel = RMR_MINI,
+WorldStaticModel = RMR_MINI,
+/* */                                                                                                                                     }
+
+
+item Aimpoint_Acro
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Aimpoint] ACRO P2 Sight,
+Icon = ACRO,
+Weight = 0.1,
+WeightModifier = 0.1,
+MaxRangeModifier = 18,
+HitChanceModifier = 40,
+AimingTimeModifier = -8,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+R870FPDB_MAGNUM;
+Serbu_Shawty;
+Benelli_RX90;
+Magpul_P10R_22LR;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+SIG_MPX;
+XM_2010_ESR_ADVW;
+AN_94_ABAKAN;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+AUG_A3_ADVW;
+M249saw_ADVW;
+M4X_SPECTRE_ADVW;
+MP5_A1_INDIX;
+SIG_SG_550_EVO;
+SIG_SG_550_C1_EVO;
+SIG_SG_550_C2_EVO;
+Magpul_P10R;
+R870FPDB_ADV;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Aimpoint][Short Range] Sight,
+MetalValue= 100,
+StaticModel = Aimpoint_Acro,
+WorldStaticModel = Aimpoint_Acro,
+/* */                                                                                                                                     }
+
+item Trijicon_ACOG_RMR
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Trijicon] ACOG Sight,
+Icon = Trijicon,
+Weight = 0.4,
+WeightModifier = 0.4,
+MaxRangeModifier = 37,
+HitChanceModifier = 32,
+AimingTimeModifier = -12,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+R870FPDB_MAGNUM;
+Serbu_Shawty;
+Benelli_RX90;
+M4X_SPECTRE_ADVW;
+Magpul_P10R_22LR;
+SIG_MPX;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+AN_94_ABAKAN;
+XM_2010_ESR_ADVW;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+AUG_A3_ADVW;
+M249saw_ADVW;
+MP5_A1_INDIX;
+SIG_SG_550_EVO;
+SIG_SG_550_C1_EVO;
+SIG_SG_550_C2_EVO;
+Magpul_P10R;
+R870FPDB_ADV;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [EOTech][Short Range] Sight,
+MetalValue= 100,
+StaticModel = Trijicon_ACOG_RMR,
+WorldStaticModel = Trijicon_ACOG_RMR,
+/* */                                                                                                                                     }
+
+
+item EOTECH_SIGHT
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [EOTech] Sight,
+Icon = EOTECH,
+Weight = 0.2,
+WeightModifier = 0.2,
+MaxRangeModifier = 31,
+HitChanceModifier = 28,
+AimingTimeModifier = -12,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+R870FPDB_MAGNUM;
+Serbu_Shawty;
+Benelli_RX90;
+M4X_SPECTRE_ADVW;
+Magpul_P10R_22LR;
+SIG_MPX;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+AN_94_ABAKAN;
+XM_2010_ESR_ADVW;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+AUG_A3_ADVW;
+M249saw_ADVW;
+MP5_A1_INDIX;
+SIG_SG_550_EVO;
+SIG_SG_550_C1_EVO;
+SIG_SG_550_C2_EVO;
+Magpul_P10R;
+R870FPDB_ADV;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [EOTech][Short Range] Sight,
+MetalValue= 100,
+StaticModel = EOTECH_SIGHT,
+WorldStaticModel = EOTECH_SIGHT,
+/* */                                                                                                                                     }
+
+
+item AIMPOINT_CS_INDIX
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  Aimpoint CS Sight,
+Icon = AIMP,
+Weight = 0.5,
+WeightModifier = 0.5,
+RecoilDelayModifier = -1.2,
+MaxRangeModifier = 42,
+HitChanceModifier = 40,
+AimingTimeModifier = -14,
+MountOn = 
+AK5C_M_EVO;
+SIGMCXVIRTUS_ADVW;
+XM_2010_ESR_ADVW;
+M4X_SPECTRE_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+AK5C_ADVW,
+PartType = Scope,
+Tooltip = [Advanced Warfare: V7.9][MOA][Long Range] Sight,
+MetalValue= 100,
+StaticModel = AIMPOINT_CS_INDIX,
+WorldStaticModel = AIMPOINT_CS_INDIXG,
+/* */                                                                                                                                     }
+
+item AIMPOINT_COMP_2
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Aimpoint] Comp 2 Sight,
+Icon = AIMPC2,
+Weight = 0.2,
+WeightModifier = 0.2,
+MaxRangeModifier = 28,
+HitChanceModifier = 32,
+AimingTimeModifier = -15,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+M249saw_ADVW;
+Magpul_P10R;
+R870FPDB_ADV;
+SIGMCXVIRTUS_ADVW;
+M4X_SPECTRE_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+Magpul_P10R_22LR;
+SIG_MPX;
+XM_2010_ESR_ADVW;
+AN_94_ABAKAN;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+R870FPDB_MAGNUM;
+Serbu_Shawty;
+Benelli_RX90;
+AUG_A3_ADVW;
+MP5_A1_INDIX;
+
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Aimpoint][MOA][Medium Range] Sight,
+MetalValue= 100,
+StaticModel = AIMPOINT_COMP_2,
+WorldStaticModel = AIMPOINT_COMP_2,
+/* */                                                                                                                                     }
+
+
+item AIMPOINT_COMP_4
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Aimpoint] Comp 4 Sight,
+Icon = Aimpoint_Comp4,
+Weight = 0.3,
+WeightModifier = 0.3,
+MaxRangeModifier = 48,
+HitChanceModifier = 32,
+AimingTimeModifier = -18,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+M249saw_ADVW;
+Magpul_P10R;
+R870FPDB_ADV;
+SIGMCXVIRTUS_ADVW;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+M4X_SPECTRE_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+Magpul_P10R_22LR;
+SIG_MPX;
+AN_94_ABAKAN;
+R870FPDB_MAGNUM;
+Serbu_Shawty;
+Benelli_RX90;
+AUG_A3_ADVW;
+MP5_A1_INDIX;
+XM_2010_ESR_ADVW;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Aimpoint][MOA][Medium Range] Sight,
+MetalValue= 100,
+StaticModel = AIMPOINT_COMP_4,
+WorldStaticModel = AIMPOINT_COMP_4,
+/* */                                                                                                                                     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+item ELCAN_SPECTRE
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Elcan] Spectre [DR] Sight,
+Icon = ELKN,
+Weight = 0.9,
+WeightModifier = 0.9,
+MaxRangeModifier = 80,
+HitChanceModifier = 55,
+AimingTimeModifier = -17,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+M249saw_ADVW;
+Magpul_P10R_22LR;
+SIG_MPX;
+AN_94_ABAKAN;
+Serbu_Shawty;
+M4X_SPECTRE_ADVW;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+Magpul_P10R;
+R870FPDB_ADV;
+AUG_A3_ADVW;
+MP5_A1_INDIX;
+XM_2010_ESR_ADVW;
+R870FPDB_MAGNUM;
+Benelli_RX90;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Vortex][MOA][Multi Range Combat] Sight,
+MetalValue= 100,
+StaticModel = ELCAN_SPECTRE,
+WorldStaticModel = ELCAN_SPECTRE,
+/* */                                                                                                                                     }
+
+
+item VORTEX_STRKEF2
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Vortex] StrikeFire Sight,
+Icon = AMG_UH1,
+Weight = 0.5,
+WeightModifier = 0.5,
+MaxRangeModifier = 34,
+HitChanceModifier = 32,
+AimingTimeModifier = -19,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+M249saw_ADVW;
+Magpul_P10R_22LR;
+SIG_MPX;
+AN_94_ABAKAN;
+Serbu_Shawty;
+M4X_SPECTRE_ADVW;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+Magpul_P10R;
+R870FPDB_ADV;
+AUG_A3_ADVW;
+MP5_A1_INDIX;
+XM_2010_ESR_ADVW;
+R870FPDB_MAGNUM;
+Benelli_RX90;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Vortex][MOA][Medium Range] Sight,
+MetalValue= 100,
+StaticModel = VORTEX_STRKEF2,
+WorldStaticModel = VORTEX_STRKEF2,
+/* */                                                                                                                                     }
+
+
+
+item VORTEX_AMG_UH1
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Vortex] AMG UH-1 Sight,
+Icon = AMG_UH1,
+Weight = 0.4,
+WeightModifier = 0.4,
+MaxRangeModifier = 32,
+HitChanceModifier = 28,
+AimingTimeModifier = -17,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+M249saw_ADVW;
+Magpul_P10R_22LR;
+SIG_MPX;
+AN_94_ABAKAN;
+Serbu_Shawty;
+M4X_SPECTRE_ADVW;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+Magpul_P10R;
+R870FPDB_ADV;
+AUG_A3_ADVW;
+MP5_A1_INDIX;
+XM_2010_ESR_ADVW;
+R870FPDB_MAGNUM;
+Benelli_RX90;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Vortex][MOA][Medium Range] Sight,
+MetalValue= 100,
+StaticModel = VORTEX_AMG_UH1,
+WorldStaticModel = VORTEX_AMG_UH1,
+/* */                                                                                                                                     }
+
+item ATACR_F1
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [ATAC-R] 7-35x56 [F1] Scope,
+Icon = Hawke,
+Weight = 2.8,
+WeightModifier = 2.8,
+MaxRangeModifier = 130,
+HitChanceModifier = 90,
+AimingTimeModifier = 13,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+M249saw_ADVW;
+AUG_A3_ADVW;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+M4X_SPECTRE_ADVW;
+MP5_A1_INDIX;
+XM_2010_ESR_ADVW;
+AN_94_ABAKAN;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+Benelli_RX90;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Vortex][Ultra Long Range] Scope,
+MetalValue= 100,
+StaticModel = ATACR_F1,
+WorldStaticModel = ATACR_F1,
+/* */                                                                                                                                     }
+
+
+
+item VORTEX_RAZOR3N
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Vortex] Razor 20x50 [Night-Ops] Scope,
+Icon = VortexRazorHD,
+Weight = 2.5,
+WeightModifier = 2.5,
+MaxRangeModifier = 180,
+HitChanceModifier = 90,
+AimingTimeModifier = 13,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+M249saw_ADVW;
+AUG_A3_ADVW;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+M4X_SPECTRE_ADVW;
+MP5_A1_INDIX;
+XM_2010_ESR_ADVW;
+AN_94_ABAKAN;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+Benelli_RX90;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Vortex][Ultra Long Range] Scope,
+MetalValue= 100,
+StaticModel = VORTEX_RAZOR3N,
+WorldStaticModel = VORTEX_RAZOR3N,
+/* */                                                                                                                                     }
+
+
+item VORTEX_RAZOR3
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Vortex] Razor 20x50 Scope,
+Icon = VortexRazorHD,
+Weight = 2.5,
+WeightModifier = 2.5,
+MaxRangeModifier = 180,
+HitChanceModifier = 90,
+AimingTimeModifier = 13,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+M249saw_ADVW;
+AUG_A3_ADVW;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+M4X_SPECTRE_ADVW;
+MP5_A1_INDIX;
+XM_2010_ESR_ADVW;
+AN_94_ABAKAN;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+Benelli_RX90;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Vortex][Ultra Long Range] Scope,
+MetalValue= 100,
+StaticModel = VORTEX_RAZOR3,
+WorldStaticModel = VORTEX_RAZOR3,
+/* */                                                                                                                                     }
+
+
+
+
+item Hawke_Endurance_2_5_10X50
+/* */                                                                                                                                     {
+Type = WeaponPart,
+DisplayName =  [Hawke] Endurance 2.5 10x50 Scope,
+Icon = Hawke,
+Weight = 1.5,
+WeightModifier = 1.5,
+MaxRangeModifier = 140,
+HitChanceModifier = 40,
+AimingTimeModifier = 7,
+MountOn = M4_URGI_BLOCK_I;
+AK5C_M_EVO;
+AK5C_ADVW;
+HK_416T;
+HK_416;
+M249saw_ADVW;
+AUG_A3_ADVW;
+XM250_RAAL_ADVW;
+M14_EBRK_ADVW;
+M4X_SPECTRE_ADVW;
+MP5_A1_INDIX;
+XM_2010_ESR_ADVW;
+AN_94_ABAKAN;
+SIGMCXVIRTUS_ADVW;
+SIGMCXVIRTUS_NSC_ADVW;
+Benelli_RX90;
+M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
+PartType = Scope,
+Tooltip = [Hawke][Long Range] Scope,
+MetalValue= 100,
+StaticModel = VORTEX_AMG_UH1,
+WorldStaticModel = VORTEX_AMG_UH1,
+/* */                                                                                                                                     }
+
+
+
+
+
+
+
+
+
+
+
+item x8Scope
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = x8 Scope,
+        Icon = Scope8x,
+        Weight = 0.8,
+        WeightModifier = 0.8,
+        AimingTimeModifier = 20,
+        MaxSightRange = 22,
+        MinSightRange = 15,
+        Tags = optics,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Scope,
+        Tooltip = Tooltip_Scope,
+        MetalValue = 22,
+        WorldStaticModel = Rifle_8XScope_Ground,
+        CanDetach = Recipe.WeaponParts.hasScrewdriver,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+item x4Scope
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = x4 Scope,
+        Icon = Scope4x,
+        Weight = 0.4,
+        WeightModifier = 0.4,
+        AimingTimeModifier = 10,
+        MaxSightRange = 16,
+        MinSightRange = 8,
+        Tags = optics,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Scope,
+        Tooltip = Tooltip_Scope,
+        MetalValue = 22,
+        WorldStaticModel = Rifle_4XScope_Ground,
+        CanDetach = Recipe.WeaponParts.hasScrewdriver,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+item x2Scope
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = x2 Scope,
+        Icon = Scope2x,
+        Weight = 0.3,
+        WeightModifier = 0.3,
+        AimingTimeModifier = 5,
+        MaxSightRange = 12,
+        MinSightRange = 4,
+        Tags = optics,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Scope,
+        Tooltip = Tooltip_Scope,
+        MetalValue = 22,
+        WorldStaticModel = Rifle_2XScope_Ground,
+        CanDetach = Recipe.WeaponParts.hasScrewdriver,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+item Sling
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Sling,
+        Icon = GunSling,
+        Weight = 0.5,
+        WeightModifier = -0.3,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Sling,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+item RecoilPad
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Recoil Pad,
+        Icon = RifleRecoilPad,
+        Weight = 0.1,
+        WeightModifier = 0.1,
+        RecoilDelayModifier = -2.0,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = RecoilPad,
+        Tooltip = Tooltip_RecoilPad,
+        WorldStaticModel = Rifle_RecoilPad_Ground,
+        CanDetach = Recipe.WeaponParts.hasScrewdriver,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+
+item FiberglassStock
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Fiberglass Stock,
+        Icon = RifleFibreglassStock,
+        Weight = 1,
+        WeightModifier = -0.5,
+        HitChanceModifier = 8,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Stock,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+item ChokeTubeImproved
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Choke Tube - Improved,
+        Icon = ShotgunChoke,
+        Weight = 0.1,
+        WeightModifier = 0.1,
+        ProjectileSpreadModifier = -0.20,
+        MaxRangeModifier = 1,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Canon,
+        Tooltip = Tooltip_ChokeTubeImproved,
+        MetalValue = 12,
+        WorldStaticModel = Shotgun_Choke_Ground,
+        CanDetach = Recipe.WeaponParts.hasScrewdriver,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+item ChokeTubeFull
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Choke Tube - Full,
+        Icon = ShotgunChoke,
+        Weight = 0.1,
+        WeightModifier = 0.1,
+        ProjectileSpreadModifier = -0.40,
+        MaxRangeModifier = 2,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Canon,
+        Tooltip = Tooltip_ChokeTubeFull,
+        MetalValue = 12,
+        WorldStaticModel = Shotgun_Choke_Ground,
+        CanDetach = Recipe.WeaponParts.hasScrewdriver,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+item Bayonnet
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Bayonnet,
+        Icon = HuntingKnife,
+        Weight = 0.2,
+        WeightModifier = 0.2,
+        AimingTimeModifier = 5,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Canon,
+        StaticModel = Bayonnet,
+        MetalValue = 15,
+        WorldStaticModel = Rifle_Bayonet_Ground,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+
+item AmmoStraps
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Ammo Straps,
+        Icon = AmmoStrap,
+        Weight = 0.5,
+        WeightModifier = 0.5,
+        ReloadTimeModifier = -5,
+        MountOn = ,
+        PartType = Sling,
+        WorldStaticModel = AmmoStrap_Ground,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+
+item GunLight
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Gun Light,
+        Icon = Flashlight2,
+        Weight = 0.2,
+        WeightModifier = 0.2,
+        AimingTimeModifier = 5,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Canon,
+        StaticModel = GunLight,
+        MetalValue = 15,
+        WorldStaticModel = Handgun_Light_Ground,
+		ActivatedItem = TRUE,
+		LightDistance = 15,
+		LightStrength = 1.3,
+		MetalValue = 10,
+		TorchCone = TRUE,
+		TorchDot = 0.66,
+		SoundMap = Activate FlashlightOn,
+		SoundMap = Deactivate FlashlightOff,
+    ToolTip = Junk From A Bygone Era,
+    }
+
+
+
+item IronSight
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Iron Sight,
+        Icon = ScopeIronSight,
+        Weight = 0.1,
+        WeightModifier = 0.1,
+        MaxRangeModifier = 3,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Scope,
+        Tooltip = Tooltip_IronSight,
+        MetalValue = 15,
+        WorldStaticModel = Rifle_IronSights_Ground,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+
+item Laser
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Laser Sight,
+        Icon = HandgunLaser,
+        Weight = 0.6,
+        WeightModifier = 0.6,
+        HitChanceModifier = 5,
+        AimingTimeModifier = -10,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Canon,
+        Tooltip = Tooltip_Laser,
+        MetalValue = 15,
+        WorldStaticModel = Handgun_Laser_Ground,
+        CanDetach = Recipe.WeaponParts.hasScrewdriver,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+
+item RedDot
+    {
+        DisplayCategory = WeaponPart,
+        Type = WeaponPart,
+        DisplayName = Red Dot Sight,
+        Icon = RedDot,
+        Weight = 0.4,
+        WeightModifier = 0.2,
+        AimingTimeModifier = -10,
+        MinSightRange = 2,
+        MaxSightRange = 10,
+        MountOn = UWU_AUG_A3_ADVW,
+        PartType = Scope,
+        Tooltip = Tooltip_RedDot,
+        StaticModel = RedDot,
+        Tags = optics,
+        MetalValue = 15,
+        WorldStaticModel = Handgun_RedDotScope_Ground,
+        CanDetach = Recipe.WeaponParts.hasScrewdriver,
+        ToolTip = Junk From A Bygone Era,
+    }
+
+
+
+
+
+
+
+item APRbullets                                                                                                                           {
+ToolTip = [Unusable] But [Required] Dev item. Keeps Errors away.,
+Icon=DEVITEM_ADVW,
+DisplayCategory = AdvancedWarfareEXDoNotUse,
+DisplayName	=	APRbullets,                                                                                                                 }
+
+item APRHornet                                                                                                                            {
+ToolTip = [Unusable] But [Required] Dev item. Keeps Errors away.,
+Icon=DEVITEM_ADVW,
+DisplayCategory = AdvancedWarfareEXDoNotUse,
+DisplayName	=	APRHornet Dev item,                                                                                                         }
+
+item INDIX_AMMOCORE                                                                                                                       {
+ToolTip = [Unusable] But [Required] Dev item. Keeps Errors away.,
+Icon=DEVITEM_ADVW,
+DisplayCategory = AdvancedWarfareEXDoNotUse,
+DisplayName	=	INDIX_AMMOCORE,                                                                                                             }
+
+item modFX_EXPLO12
+/* */                                                                                                                                     {
+DisplayCategory = AdvancedWarfareEXDoNotUse,
+Weight=0.1,
+Type=Normal,
+DisplayName=modFX_EXPLO12,
+Icon=exploshot1,
+ToolTip = Do not use. Spawn. etc.,
+/* */                                                                                                                                    }}

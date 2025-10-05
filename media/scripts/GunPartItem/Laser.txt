@@ -1,8 +1,5 @@
-module Gunpart{
-    imports
-	{
-		Base,
-	}
+module Base{
+
     /****************************** AR Series ******************************/
     item PEQ15
     {

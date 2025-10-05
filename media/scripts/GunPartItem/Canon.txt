@@ -1,10 +1,5 @@
-module Gunpart
+module Base
 {
-	imports
-	{
-		Base,
-	}
-
     /****************************** AR Series ******************************/
 	item M4A1_suppressor_tan
     {
@@ -23,6 +18,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = M4A1_suppressor_tan,
+        StaticModel = M4A1_suppressor_tan,
     }
 	    model M4A1_suppressor_tan
     {
@@ -46,6 +42,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = M4A1_suppressor_black,
+        StaticModel = M4A1_suppressor_black,
     }
 	    model M4A1_suppressor_black
     {
@@ -69,6 +66,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = Sig_suppressor,
+        StaticModel = Sig_suppressor,
     }
 	model Sig_suppressor
     {
@@ -92,6 +90,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = Silencer3,
+        StaticModel = Silencer3,
     }
 	model Silencer3
     {
@@ -115,6 +114,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = Silencer5,
+        StaticModel = Silencer5,
     }
 	model Silencer5
     {
@@ -138,6 +138,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = Silencer6,
+        StaticModel = Silencer6,
     }
 	model Silencer6
     {
@@ -161,6 +162,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = silencer_cover,
+        StaticModel = silencer_cover,
     }
 	model silencer_cover
     {
@@ -184,6 +186,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = Silencer1,
+        StaticModel = Silencer1,
     }
 	model Silencer1
     {
@@ -207,6 +210,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = Silencer2,
+        StaticModel = Silencer2,
     }
 	model Silencer2
     {
@@ -230,6 +234,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = Silencer4,
+        StaticModel = Silencer4,
     }
 	model Silencer4
     {
@@ -254,6 +259,7 @@ module Gunpart
         PartType = Canon,
         Tooltip = "Suppressor<br>Aiming time: -1<br>Damage: -0.5<br>Range: -1<br>Noise reduction: -70%",
         WorldStaticModel = Pistol_suppressor,
+        StaticModel = Pistol_suppressor,
     }
 	model Pistol_suppressor
     {

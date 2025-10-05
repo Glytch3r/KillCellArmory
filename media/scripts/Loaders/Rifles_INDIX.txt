@@ -1,0 +1,953 @@
+module Base
+{
+	model M1A
+	{
+		mesh = weapons/firearms/Rifles_Semi|M1A,
+		texture = weapons/firearms/PALETTE/PALETTE_2,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = -0.0020 0.4490 0.0250,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+	model CHEYTACC_INTERVENTION
+	{
+		mesh = weapons/firearms/Rifles_BoltAction|CHEYTACC_INT,
+		texture = weapons/firearms/PALETTE/PALETTE_2,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.7700 0.0310,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+	model Springfield_Helion_VHS2
+	{
+		mesh = weapons/firearms/Rifles_Bullpup|Springfield_Helion_VHS2,
+		texture = weapons/firearms/PALETTE/PALETTE_2,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 178.0000 -90.0000 -174.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.3690 0.0160,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.3340 0.0160,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.2240 -0.0070,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0140 0.1930 0.0200,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.0730 0.0540,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+	model RemingtonWR66_ADVW
+	{
+		mesh =
+weapons/firearms/ADVW_INDIX|RemingtonWR66_ADVW,
+		texture =
+weapons/firearms/APRHunter1kM,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 178.0000 -90.0000 -174.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.5400 0.0290,
+			rotate = -91.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.5400 0.0290,
+			rotate = -89.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.3290 0.0090,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.3120 -0.0010,
+			rotate = 91.0000 0.0000 -180.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.3290 0.0100,
+			rotate = -91.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0160 0.3130 0.0190,
+			rotate = -91.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.1270 0.0400,
+			rotate = 1.0000 0.0000 0.0000,
+		}
+	}
+	model RemingtonSR66_ADVW
+	{
+		mesh =
+weapons/firearms/ADVW_INDIX|RemingtonWR66_ADVW,
+		texture =
+weapons/firearms/APRSnowVeil1k,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 178.0000 -90.0000 -174.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.5400 0.0290,
+			rotate = -91.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.5400 0.0290,
+			rotate = -89.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.3290 0.0090,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.3290 -0.0030,
+			rotate = 91.0000 0.0000 -180.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.3290 0.0100,
+			rotate = -91.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0160 0.3130 0.0190,
+			rotate = -91.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.1350 0.0400,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+	model M14_EBR_ADVW
+	{
+		mesh =
+weapons/firearms/ADVW_INDIX|M14_EBR_ADVW,
+		texture =
+weapons/firearms/EBRK,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 178.0000 -90.0000 -174.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.4710 0.0240,
+			rotate = -89.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.4790 0.0240,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.2820 -0.0060,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.2970 -0.0060,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.3000 -0.0060,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0150 0.3130 0.0140,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.1350 0.0420,
+			rotate = -1.0000 0.0000 0.0000,
+		}
+	}
+	model M110_ADVW
+	{
+		mesh = 
+weapons/firearms/ADVW_INDIX|M110_ADVW,
+		texture = 
+weapons/firearms/M4,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.4470 0.0270,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.4470 0.0270,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.2250 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.2240 0.0040,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.2270 0.0030,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0000 0.2850 0.0520,
+			rotate = 0.0000 -90.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.0340 0.0500,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+	model MSR_788_ADVW
+	{
+		mesh = 
+weapons/firearms/ADVW_INDIX|MSR_788_ADVW,
+		texture = 
+weapons/firearms/WRifle,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.4870 0.0250,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.4850 0.0260,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.2370 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.2290 -0.0020,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.2230 -0.0020,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0150 0.2690 0.0120,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.1030 0.0410,
+			rotate = 89.0000 0.0000 0.0000,
+		}
+	}
+	model FN_FAL_R_INDIX
+	{
+		mesh = 
+weapons/firearms/ADVW_INDIX|FN_FAL_R_INDIX,
+		texture = 
+weapons/firearms/FALKN,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = -0.0030 0.5230 0.0400,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = -0.0020 0.5220 0.0400,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.2630 0.0240,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = -0.0010 0.2590 0.2570,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = -0.0020 0.2690 0.2570,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0160 0.2790 0.0430,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = -0.0020 0.0610 0.0600,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+	model Karabiner98KT_ADVW	                                                                            	 {
+mesh = 
+weapons/firearms/ADVW_INDIX|Karabiner98KT_ADVW,
+texture = 
+weapons/firearms/K98K,
+attachment world					{   offset = 0.0000 0.0000 0.0000, rotate =  0.0000 0.0000 0.0000,       }
+attachment muzzle					{   offset = 0.0000 -0.0350 0.4640, rotate = 0.0000 0.0000 0.0000,       }
+attachment Suppression					{   offset = 0.0000 0.0250 0.6380, rotate = 0.0000 0.0000 0.0000,        }
+attachment ForeGrip_INDIX			{   offset = 0.0000 0.0000 0.0000, rotate = 0.0000 0.0000 0.0000,        }
+attachment RecoilPad				{   offset = 0.0000 -0.0170 0.2570, rotate = 0.0000 0.0000 0.0000,       }
+attachment RecoilPad2				{   offset = 0.0000 -0.0170 0.2570, rotate = 0.0000 0.0000 0.0000,       }
+attachment XM_LASER_INDIX			{   offset = -0.0130 -0.0150 0.2200, rotate = 0.0000 0.0000 0.0000,      }
+attachment Scope_EVO			{   offset = 0.0000 -0.0520 0.1650, rotate = 0.0000 0.0000 0.0000,      }}
+	model M10701_ADVW
+	{
+		mesh = 
+weapons/firearms/ADVW_INDIX|M10701_ADVW,
+		texture = 
+weapons/firearms/B50CX4,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 178.0000 -90.0000 -174.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 -0.0350 0.4640,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.0250 0.6380,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.3370 0.0030,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 -0.0170 0.2570,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = -0.0130 -0.0150 0.2200,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.1780 0.0420,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+	model M14_Remaster_INDIX
+	{
+		mesh = 
+weapons/firearms/ADVW_INDIX|M14_Remaster_INDIX,
+		texture = 
+weapons/firearms/AssaultRifle02,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.5230 0.0360,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.5210 0.0350,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.3000 0.0110,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.3000 0.0120,
+			rotate = 90.0000 0.0000 180.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.3000 0.0100,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0140 0.2970 0.0270,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.1410 0.0450,
+			rotate = 90.0000 0.0000 0.0000,
+		}
+
+		attachment scope
+		{
+			offset = 0.0000 0.1080 0.0610,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment scope2
+		{
+			offset = 0.0000 0.1080 0.0440,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment reddot
+		{
+			offset = 0.0000 0.1080 0.0450,
+			rotate = 180.0000 0.0000 180.0000,
+		}
+	}
+	model XM_2010_ESR_ADVW
+	{
+		mesh = 
+weapons/firearms/ADVW_INDIX|XM_2010_ESR_ADVW,
+		texture = 
+weapons/firearms/XM2010M24,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 178.0000 -90.0000 -174.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.6470 0.0380,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.6440 0.0380,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.4330 0.0100,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.4340 0.0120,
+			rotate = 90.0000 0.0000 180.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.4370 0.0180,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0260 0.4350 0.0390,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.1530 0.0630,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment scope
+		{
+			offset = 0.0000 0.1490 0.0650,
+			rotate = 90.0000 0.0000 0.0000,
+		}
+	}
+	model Karabiner98K_ADVW	                                                                            	     {
+mesh =
+weapons/firearms/ADVW_INDIX|Karabiner98K_ADVW,
+texture =
+weapons/firearms/K98K,
+attachment world					{   offset = 0.0000 0.0000 0.0000, rotate =  0.0000 0.0000 0.0000,       }
+attachment muzzle					{   offset = 0.0000 -0.0350 0.4640, rotate = 0.0000 0.0000 0.0000,       }
+attachment Suppression					{   offset = 0.0000 0.0250 0.6380, rotate = 0.0000 0.0000 0.0000,        }
+attachment ForeGrip_INDIX			{   offset = 0.0000 0.0000 0.0000, rotate = 0.0000 0.0000 0.0000,        }
+attachment RecoilPad				{   offset = 0.0000 -0.0170 0.2570, rotate = 0.0000 0.0000 0.0000,       }
+attachment RecoilPad2				{   offset = 0.0000 -0.0170 0.2570, rotate = 0.0000 0.0000 0.0000,       }
+attachment XM_LASER_INDIX			{   offset = -0.0130 -0.0150 0.2200, rotate = 0.0000 0.0000 0.0000,      }
+attachment Scope_EVO			{   offset = 0.0000 -0.0520 0.1650, rotate = 0.0000 0.0000 0.0000,      }}
+	model R700_ADVW
+	{
+		mesh =
+weapons/firearms/ADVW_INDIX|R700_ADVW,
+		texture =
+weapons/firearms/1903,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.7130 0.0380,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.7110 0.0370,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.3490 0.0020,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.4000 0.0090,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.4010 0.0100,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0090 0.3990 0.0220,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.1870 0.0600,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+	model L96_A1_ADVW
+	{
+		mesh =
+weapons/firearms/ADVW_INDIX|L96_A1_ADVW,
+		texture =
+weapons/firearms/l96,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.7550 0.0140,
+			rotate = -91.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.7530 0.0140,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.3430 -0.0200,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.3460 -0.0260,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.3420 -0.0260,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = -0.0130 0.3480 0.0010,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.1630 0.0440,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+	model M40A2Operator_ADVW
+	{
+		mesh =
+weapons/firearms/ADVW_INDIX|M40A2Operator_ADVW,
+		texture =
+weapons/firearms/M40,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 178.0000 -90.0000 -174.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.7050 0.0350,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.6860 0.0350,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.2210 0.0050,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.3480 0.0030,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.2180 0.0030,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = 0.0150 0.3100 0.2200,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.1330 0.0450,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+	model M1_Garand_ADVW	                                                                            	     {
+mesh =
+weapons/firearms/ADVW_INDIX|M1_Garand_ADVW,
+texture =
+weapons/firearms/M1Garand,
+attachment world					{   offset = 0.0000 0.0000 0.0000, rotate =  0.0000 0.0000 0.0000,       }
+attachment muzzle					{   offset = 0.0000 -0.0350 0.4640, rotate = 0.0000 0.0000 0.0000,       }
+attachment Suppression					{   offset = 0.0000 0.0250 0.6380, rotate = 0.0000 0.0000 0.0000,        }
+attachment ForeGrip_INDIX			{   offset = 0.0000 0.0000 0.0000, rotate = 0.0000 0.0000 0.0000,        }
+attachment RecoilPad				{   offset = 0.0000 -0.0170 0.2570, rotate = 0.0000 0.0000 0.0000,       }
+attachment RecoilPad2				{   offset = 0.0000 -0.0170 0.2570, rotate = 0.0000 0.0000 0.0000,       }
+attachment XM_LASER_INDIX			{   offset = -0.0130 -0.0150 0.2200, rotate = 0.0000 0.0000 0.0000,      }
+attachment Scope_EVO			{   offset = 0.0000 -0.0520 0.1650, rotate = 0.0000 0.0000 0.0000,      }}
+	model Remington_MSR_ADVW	                                                                            	 {
+mesh =
+weapons/firearms/ADVW_INDIX|Remington_MSR_ADVW,
+texture =
+weapons/firearms/M4,
+attachment world					{   offset = 0.0000 0.0000 0.0000, rotate =  0.0000 0.0000 0.0000,       }
+attachment muzzle					{   offset = 0.0000 -0.0350 0.4640, rotate = 0.0000 0.0000 0.0000,       }
+attachment Suppression					{   offset = 0.0000 0.0250 0.6380, rotate = 0.0000 0.0000 0.0000,        }
+attachment ForeGrip_INDIX			{   offset = 0.0000 0.0000 0.0000, rotate = 0.0000 0.0000 0.0000,        }
+attachment RecoilPad				{   offset = 0.0000 -0.0170 0.2570, rotate = 0.0000 0.0000 0.0000,       }
+attachment RecoilPad2				{   offset = 0.0000 -0.0170 0.2570, rotate = 0.0000 0.0000 0.0000,       }
+attachment XM_LASER_INDIX			{   offset = -0.0130 -0.0150 0.2200, rotate = 0.0000 0.0000 0.0000,      }
+attachment Scope_EVO			{   offset = 0.0000 -0.0520 0.1650, rotate = 0.0000 0.0000 0.0000,      }}
+	model EnfieldSMLE
+	{
+		mesh =
+weapons/firearms/Rifles_BoltAction|EnfieldSMLE,
+		texture =
+weapons/firearms/PALETTE/PALETTE_2,
+
+		attachment world
+		{
+			offset = 0.0000 0.0000 0.0000,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment muzzle
+		{
+			offset = 0.0000 0.7000 0.0290,
+			rotate = -90.0000 0.0000 0.0000,
+		}
+
+		attachment Suppression
+		{
+			offset = 0.0000 0.6980 0.0290,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment ForeGrip_INDIX
+		{
+			offset = 0.0000 0.4480 0.0050,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad
+		{
+			offset = 0.0000 0.4980 0.0080,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment RecoilPad2
+		{
+			offset = 0.0000 0.4950 0.0080,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment XM_LASER_INDIX
+		{
+			offset = -0.0130 0.5530 0.0070,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+
+		attachment Scope_EVO
+		{
+			offset = 0.0000 0.2310 0.0950,
+			rotate = 0.0000 0.0000 0.0000,
+		}
+	}
+}

@@ -1,9 +1,6 @@
-module Gunpart
+module Base
 {
-	imports
-	{
-		Base,
-	}
+
     /****************************** 556 ******************************/
     item Clip_mag_556_30rnd
     {

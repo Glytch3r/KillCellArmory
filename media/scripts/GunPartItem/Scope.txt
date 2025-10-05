@@ -1,9 +1,5 @@
-module Gunpart
+module Base
 {
-	imports
-	{
-		Base,
-	}
 	item M4A1_aimpoint_magnifer_tan
     {
         Type = WeaponPart,
@@ -26,6 +22,7 @@ module Gunpart
         MountOn =   M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
         Tooltip = "Scope<br>Tiempo de apuntado:-2<br>Alcance:+2",
         WorldStaticModel = M4A1_aimpoint_magnifer_tan,
+        StaticModel = M4A1_aimpoint_magnifer_tan,
     }
 	    model M4A1_aimpoint_magnifer_tan
 	{
@@ -54,6 +51,7 @@ module Gunpart
         MountOn =   M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
         Tooltip = "Scope<br>Tiempo de apuntado:-2<br>Alcance:+2",
         WorldStaticModel = M4A1_aimpoint_tan,
+        StaticModel = M4A1_aimpoint_tan,
     }
 	    model M4A1_aimpoint_tan
 	{
@@ -82,6 +80,7 @@ module Gunpart
         MountOn =   M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
         Tooltip = "Scope<br>Tiempo de apuntado:-2<br>Alcance:+2",
         WorldStaticModel = M4A1_eotech_magnifer,
+        StaticModel = M4A1_eotech_magnifer,
     }
 	    model M4A1_eotech_magnifer
 	{
@@ -110,6 +109,7 @@ module Gunpart
         MountOn =   M4A1;M4A1_black;M4A1_tan;HK416_Vanguard_black_tan;HK416_Vanguard_tan;HK416_Vanguard_black;Sig_MCX_tan;Sig_MCX_black;Sig_MCX_LVAW;Sig_MCX_LVAW_black;SR16;M4_14_5;MCX;HK416_tanonized_1;HK416_tanonized_2;KS_1,
         Tooltip = "Scope<br>Tiempo de apuntado:-2<br>Alcance:+2",
         WorldStaticModel = M4A1_eotech_vudu,
+        StaticModel = M4A1_eotech_vudu,
     }
 	    model M4A1_eotech_vudu
 	{
