@@ -2,7 +2,6 @@
 <animNode x_extends="Idle.xml">
 	<m_Name>AltAnimIdle</m_Name>
 	<m_AnimName>AltAnimIdle</m_AnimName>
-
 	<m_blendInTime>2</m_blendInTime>
 	<m_blendOutTime>2</m_blendOutTime>
 	
@@ -30,7 +29,8 @@
 		<m_Target>aim_rifle</m_Target>
 		<m_AnimName>AltAnimIdleToAim</m_AnimName>
 		<!-- <m_AnimName>Bob_IdleToAim_Rifle</m_AnimName> -->
-		
+		<m_blendInTime>0.5</m_blendInTime>
+		<m_speedScale>1.5</m_speedScale>
 	</m_Transitions>
 	<m_Transitions>
 		<m_Target>walkRifle</m_Target>

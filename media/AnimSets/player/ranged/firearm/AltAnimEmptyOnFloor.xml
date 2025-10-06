@@ -2,7 +2,7 @@
 <animNode x_extends="AltAnimDefault.xml">
 	<m_Name>AltAnimEmptyOnFloor</m_Name>
 	<m_Conditions>
-		<m_Name>isAltAnim</m_Name>
+		<m_Name>isAltAnim2</m_Name>
 		<m_Type>BOOL</m_Type>
 		<m_BoolValue>true</m_BoolValue>
 	</m_Conditions>
