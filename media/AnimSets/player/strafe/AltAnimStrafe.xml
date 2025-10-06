@@ -1,9 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<animNode x_extends="strafeDefault.xml">
+<animNode x_extends="AltAnimStrafe_Default.xml">
 	<!-- strafeRifle -->
 	<m_Name>AltAnimStrafe</m_Name>
 	<!-- Bob_IdleAimRifle -->
 	<m_AnimName>AltAnimWalkAimRifle</m_AnimName>
+	<m_SpeedScale>1</m_SpeedScale>
+	<!-- <m_SpeedScale>StrafeSpeed</m_SpeedScale> -->
+
 	<m_Conditions>
 		<m_Name>isAltAnim</m_Name>
 		<m_Type>BOOL</m_Type>

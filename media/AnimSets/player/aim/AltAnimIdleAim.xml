@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<animNode x_extends="aim_default.xml">
+<animNode x_extends="AltAnimIdleAim_default.xml">
 	<m_Name>AltAnimIdleAim</m_Name>
 	<m_AnimName>AltAnimIdleAim</m_AnimName>
 	<!-- <m_AnimName>AltAnimIdleAimRifle</m_AnimName> -->

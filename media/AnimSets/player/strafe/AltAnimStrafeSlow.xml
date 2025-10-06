@@ -2,6 +2,7 @@
 <animNode x_extends="AltAnimStrafe.xml">
 	<m_Name>AltAnimStrafeSlow</m_Name>
 	<m_BlendTime>0.10</m_BlendTime>
+	<m_SpeedScale>0.8</m_SpeedScale>
 		
 	<m_Conditions>
 		<m_Name>isAltAnim</m_Name>
@@ -18,19 +19,20 @@
 	<m_2DBlends />
 	<m_2DBlends />
 	<m_2DBlends>
-		<m_AnimName>AltAnimStrafeB</m_AnimName> 
-<!-- 		<m_AnimName>Bob_WalkBwdAimRifleSlow</m_AnimName> -->
+		<!-- <m_AnimName>AltAnimStrafeB</m_AnimName>  -->
+		<m_AnimName>AltAnimWalkBwdAimRifle</m_AnimName>
 	</m_2DBlends>
 	<m_2DBlends />
 	<m_2DBlends />
 	<m_2DBlends>
-		<m_AnimName>AltAnimStrafeBL</m_AnimName> 
-<!-- 		<m_AnimName>Bob_WalkBwdAimShotgun_DiagLSlow</m_AnimName> -->
+		<!-- <m_AnimName>AltAnimStrafeBL</m_AnimName>  -->
+		<m_AnimName>AltAnimWalkBwdAimShotgun_DiagL</m_AnimName>
 	</m_2DBlends>
 	<m_2DBlends>
-		<m_AnimName>AltAnimStrafeBR</m_AnimName> 
-<!-- 		<m_AnimName>Bob_WalkBwdAimShotgun_DiagRSlow</m_AnimName> -->
+		<!-- <m_AnimName>AltAnimStrafeBR</m_AnimName>  -->
+		<m_AnimName>AltAnimWalkBwdAimShotgun_DiagR</m_AnimName>
 	</m_2DBlends>
 	<m_2DBlends />
 	<m_2DBlends />
 </animNode>
+
